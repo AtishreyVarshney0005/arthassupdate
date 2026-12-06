@@ -17,6 +17,29 @@ export default function Approach() {
             </article>
           ))}
         </div>
+        <div className="purpose-block">
+          <div className="purpose-heading" data-reveal="up">
+            <img className="purpose-logo" src="/tablogo.jpeg" alt="ARTHASS" />
+            <p>{approach.visionMissionEyebrow}</p>
+          </div>
+          <div className="purpose-grid">
+            {[approach.vision, approach.mission].map((item, index) => (
+              <article
+                key={item.title}
+                className="purpose-card"
+                data-reveal="up"
+                data-reveal-order={index}
+              >
+                <span className="purpose-icon"><Icon name={item.icon} size={26} /></span>
+                <div>
+                  <span className="purpose-number">0{index + 1}</span>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

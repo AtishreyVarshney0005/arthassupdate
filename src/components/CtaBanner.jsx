@@ -15,8 +15,8 @@ export default function CtaBanner() {
         <svg className="cta-chart" viewBox="0 0 200 120" aria-hidden="true">
           <defs>
             <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stopColor="#a66b20" />
-              <stop offset="1" stopColor="#e0bd7c" />
+              <stop offset="0" stopColor="#A5701F" />
+              <stop offset="1" stopColor="#E2B565" />
             </linearGradient>
           </defs>
           <rect x="10" y="95" width="26" height="15" rx="3" fill="url(#g1)" />

@@ -1,6 +1,5 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
-import ClientTrust from "./components/ClientTrust";
 import Approach from "./components/Approach";
 import Services from "./components/Services";
 import Work from "./components/Work";
@@ -21,7 +20,6 @@ export default function App() {
       <main>
         <Hero />
         <Approach />
-        <ClientTrust />
         <Services />
         <Work />
         <Process />

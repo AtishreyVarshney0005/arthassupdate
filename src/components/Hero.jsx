@@ -1,55 +1,102 @@
+import { useEffect, useState } from "react";
 import Icon from "./Icon";
-import { hero } from "../data/content";
+import { site } from "../data/content";
+
+const heroPhrases = ["ANALYSE", "DESIGN", "CREATE", "PUBLISH"];
+
+const creativeTiles = [
+  { description: "We design — ARTHASS branding on a laptop", position: "0% 0%" },
+  { description: "Grow your business digitally — ARTHASS billboard", position: "100.7% 0%" },
+  { description: "Stay ahead with powerful media solutions", position: "0% 53.1%" },
+  { description: "Your brand, our strategy", position: "100.7% 53.1%" },
+  { description: "Digital growth partner for your business", position: "0% 103.1%" },
+  { description: "Advertising that delivers", position: "100.7% 103.1%" },
+];
+
+const heroServices = [
+  "Creative Strategy",
+  "Digital Marketing",
+  "Web & App Development",
+  "Ad Design & Branding",
+];
 
 export default function Hero() {
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [displayedPhrase, setDisplayedPhrase] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setDisplayedPhrase(heroPhrases[phraseIndex]);
+      return undefined;
+    }
+
+    const phrase = heroPhrases[phraseIndex];
+    const isComplete = displayedPhrase === phrase;
+    const isEmpty = displayedPhrase.length === 0;
+    const delay = !isDeleting && isComplete ? 1500 : isDeleting ? 55 : 95;
+
+    const timeoutId = window.setTimeout(() => {
+      if (isComplete && !isDeleting) {
+        setIsDeleting(true);
+      } else if (isDeleting && isEmpty) {
+        setPhraseIndex((index) => (index + 1) % heroPhrases.length);
+        setIsDeleting(false);
+      } else {
+        setDisplayedPhrase((current) => (
+          isDeleting ? current.slice(0, -1) : phrase.slice(0, current.length + 1)
+        ));
+      }
+    }, delay);
+
+    return () => window.clearTimeout(timeoutId);
+  }, [displayedPhrase, isDeleting, phraseIndex]);
+
   return (
-    <section className="hero" id="home">
+    <section className="hero hero-creative" id="home">
       <div className="hero-bg" aria-hidden="true" />
       <div className="container hero-inner">
         <div className="hero-copy">
-          <span className="pill">{hero.eyebrow}</span>
-          <h1>
-            {hero.titleLead}
-            <br />
-            {hero.titleLine2} <span className="grad-text">{hero.titleAccent}</span>
+          <span className="pill">Digital Growth Partner <i /> Strategy · Creativity · Performance</span>
+          <h1 className="hero-typewriter-title" aria-label="We analyse, we design, we create, and we publish">
+            <span className="hero-typewriter-static" aria-hidden="true">WE </span>
+            <span className="hero-typewriter-phrase" aria-hidden="true">{displayedPhrase}</span>
+            <span className="hero-typewriter-static" aria-hidden="true"> !</span>
+            <span className="hero-typewriter-cursor" aria-hidden="true" />
           </h1>
-          <p className="hero-typewriter">{hero.body}</p>
+          <h2 className="hero-subheading">We Will Be Your Backbone</h2>
+          <p>ARTHASS connects strategy, creative production and performance marketing to help educational institutions strengthen their digital presence, communicate their value and attract relevant audiences. We build connected marketing systems around your goals not disconnected activities.</p>
           <div className="hero-actions">
-            <a className="btn btn-primary btn-lg" href="#contact">
-              {hero.primaryCta} <Icon name="arrow" size={16} />
+            <a className="btn btn-primary btn-lg" href={site.primaryCta.href}>
+              {site.primaryCta.label} <Icon name="arrow" size={16} />
             </a>
             <a className="btn btn-ghost btn-lg" href="#work">
               <span className="play-dot"><Icon name="play" size={12} fill="currentColor" /></span>
-              {hero.secondaryCta}
+              Explore Our Work
             </a>
           </div>
+          <div className="hero-art-note"><span /> Strategy, creativity &amp; measurable growth</div>
         </div>
-        <div className="hero-visual" aria-hidden="true">
-          <div className="visual-glow" aria-hidden="true" />
-          <div className="visual-card">
-            <div className="visual-heading">
-              <span className="visual-mark"><img src="/logo.jpeg" alt="" /></span>
-              <span className="visual-caption">GROWTH, CONNECTED</span>
-              <span className="visual-live"><i /> IN SYNC</span>
-            </div>
-            <div className="growth-map">
-              <svg className="growth-lines" viewBox="0 0 420 250" fill="none" aria-hidden="true">
-                <path d="M210 124 98 65M210 124 322 65M210 124v88" />
-                <circle cx="210" cy="124" r="86" />
-              </svg>
-              <div className="growth-center"><Icon name="trend" size={30} /><span>Growth<br />with purpose</span></div>
-              <div className="growth-node node-strategy"><Icon name="lightbulb" size={19} /><span>Strategy</span></div>
-              <div className="growth-node node-production"><Icon name="play" size={19} /><span>Production</span></div>
-              <div className="growth-node node-performance"><Icon name="chart" size={19} /><span>Performance</span></div>
-            </div>
-            <div className="visual-foot"><span>Clear direction</span><span>Thoughtful creative</span><span>Measured progress</span></div>
-          </div>
-
-          <br/><br/>
-          <div className="visual-note"><span className="note-spark">✦</span> Built around your goals.</div>
+        <div className="hero-creative-wall" aria-hidden="true">
+          <span className="hero-wall-glow" />
+          {creativeTiles.map((tile, index) => (
+            <div
+              className={`hero-creative-tile hero-creative-tile-${index + 1}`}
+              key={tile.description}
+              style={{ backgroundPosition: tile.position }}
+            />
+          ))}
+          <span className="hero-wall-spark hero-wall-spark-one">✦</span>
+          <span className="hero-wall-spark hero-wall-spark-two">✦</span>
         </div>
       </div>
-      <div className="hero-corner" aria-hidden="true" />
+      <div className="container hero-service-wrap">
+        <ul className="hero-services" aria-label="Our services">
+          {heroServices.map((service) => (
+            <li className="hero-service" key={service}>{service}</li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

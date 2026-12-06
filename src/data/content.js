@@ -32,27 +32,26 @@ export const site = {
 export const nav = [
   { label: "Home", href: "#home" },
   { label: "About", href: "#approach" },
-  { label: "Our Clients", href: "#clients" },
   { label: "Services", href: "#services" },
   { label: "Industries We Support", href: "#work" },
   { label: "Resources", href: "#faqs" },
   { label: "Contact", href: "#contact" },
 ];
 
-export const hero = {
-  eyebrow: "SCHOOLS & COLLEGES • STRATEGY • CREATIVE • GROWTH",
-  titleLead: "Digital growth for",
-  titleLine2: "schools &",
-  titleAccent: "colleges.",
-  body: "ARTHASS connects strategy, creative production and performance marketing to help educational institutions strengthen their digital presence, communicate their value and attract relevant audiences. We build connected marketing systems around your goals not disconnected activities.",
-  primaryCta: "Book a Growth Consultation",
-  secondaryCta: "Explore Our Work",
-  badges: ["Build Visibility", "Generate Demand", "Drive Growth"],
-};
-
 export const approach = {
   eyebrow: "The ARTHASS approach",
   heading: "One connected system. Three growth engines.",
+  visionMissionEyebrow: "Where we are headed",
+  vision: {
+    icon: "eye",
+    title: "Our Vision",
+    text: "At ARTHASS, we aim to deliver premier web design, development, and digital marketing solutions that drive profitable online growth. We continuously improve our technology, innovation, customer service, and commitment to clients.",
+  },
+  mission: {
+    icon: "target",
+    title: "Our Mission",
+    text: "To stay ahead in the evolving digital world by investing in skilled people, modern technologies, and improved processes. We strive to deliver excellent service and become a trusted growth partner for businesses.",
+  },
   items: [
     {
       icon: "lightbulb",

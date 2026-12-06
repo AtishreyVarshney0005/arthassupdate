@@ -11,14 +11,27 @@ export default function Services() {
           <TypewriterHeading className="section-title">{services.heading}</TypewriterHeading>
           <p className="sub">{services.sub}</p>
         </div>
-        <div className="grid grid-4">
+        <div className="service-box-grid">
           {services.items.map((s, index) => (
-            <a key={s.title} href={s.href} className={`card service tone-${s.tone}`} data-reveal="up" data-reveal-order={index}>
-              <span className={`icon-box ${s.tone}`}><Icon name={s.icon} size={20} /></span>
-              <h3>{s.title}</h3>
-              <p>{s.text}</p>
-              <span className={`go ${s.tone}`}><Icon name="arrow" size={16} /></span>
-            </a>
+            <div key={s.title} className="serviceBox" data-reveal="up" data-reveal-order={index}>
+              <a href={s.href} className="service-icon" aria-label={`Explore ${s.title}`}>
+                <span><Icon name={s.icon} size={24} /></span>
+              </a>
+              <div className="service-content">
+                <a href={s.href}>
+                  <h3 className="service-box-heading">{s.title}</h3>
+                  <p className="description">{s.text}</p>
+                </a>
+                <a
+                  href={s.href}
+                  className="read-more"
+                  aria-label={`Read more about ${s.title}`}
+                  title="Read More"
+                >
+                  <Icon name="plus" size={16} />
+                </a>
+              </div>
+            </div>
           ))}
         </div>
       </div>
