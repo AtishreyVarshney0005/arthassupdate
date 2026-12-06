@@ -1,6 +1,7 @@
 import Icon from "./Icon";
 import Logo from "./Logo";
 import { footer, site } from "../data/content";
+import { resolveSiteHref } from "../utils/navigation";
 
 export default function Footer() {
   const socialLinks = ["facebook", "instagram", "linkedin", "youtube"].filter(
@@ -16,16 +17,30 @@ export default function Footer() {
         </div>
         <div data-reveal="up" data-reveal-order="1">
           <h4>Quick Links</h4>
-          <ul>{footer.quickLinks.map((l) => <li key={l.label}><a href={l.href}>{l.label}</a></li>)}</ul>
+          <ul>{footer.quickLinks.map((l) => (
+            <li key={l.label}>
+              <a
+                href={resolveSiteHref(l.href)}
+                target={l.target}
+                rel={l.target === "_blank" ? "noopener noreferrer" : undefined}
+              >
+                {l.label}
+              </a>
+            </li>
+          ))}</ul>
         </div>
         <div data-reveal="up" data-reveal-order="2">
           <h4>Our Services</h4>
-          <ul>{footer.services.map((s) => <li key={s}><a href="#services">{s}</a></li>)}</ul>
+          <ul>{footer.services.map((s) => (
+            <li key={s}>
+              <a href="/services.html" target="_blank" rel="noopener noreferrer">{s}</a>
+            </li>
+          ))}</ul>
         </div>
         <div data-reveal="up" data-reveal-order="3">
           <h4>Start a conversation</h4>
           <p className="footer-invite">Tell us what you want your marketing to achieve. We'll help you find a sensible next step.</p>
-          <a className="footer-contact-link" href="#contact">
+          <a className="footer-contact-link" href={resolveSiteHref("#contact")}>
             Talk to our team <Icon name="arrow" size={15} />
           </a>
           {socialLinks.length > 0 && (
@@ -47,10 +62,10 @@ export default function Footer() {
         </div>
         <ul className="footer-education-links">
           {footer.education.links.map((item) => (
-            <li key={item}><a href="#contact">{item}</a></li>
+            <li key={item}><a href={resolveSiteHref("#contact")}>{item}</a></li>
           ))}
         </ul>
-        <a className="footer-education-cta" href="#contact">
+        <a className="footer-education-cta" href={resolveSiteHref("#contact")}>
           {footer.education.cta} <Icon name="arrow" size={15} />
         </a>
       </section>

@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import AgencyIntro from "./components/AgencyIntro";
 import Approach from "./components/Approach";
 import Services from "./components/Services";
 import Work from "./components/Work";
@@ -13,20 +14,56 @@ import ScrollReveal from "./components/ScrollReveal";
 import WhatsAppButton from "./components/WhatsAppButton";
 
 export default function App() {
+  const isAboutPage = window.location.pathname === "/about.html";
+  const isServicesPage = window.location.pathname === "/services.html";
+  const isResourcesPage = window.location.pathname === "/resources.html";
+  const isContactPage = window.location.pathname === "/contact.html";
+  const isIndustriesPage = window.location.pathname === "/industries.html";
+
   return (
     <>
       <ScrollReveal />
       <Header />
       <main>
-        <Hero />
-        <Approach />
-        <Services />
-        <Work />
-        <Process />
-        <Testimonials />
-        <FAQ />
-        <CtaBanner />
-        <Contact />
+        {isAboutPage ? (
+          <>
+            <Hero />
+            <Approach />
+          </>
+        ) : isServicesPage ? (
+          <>
+            <Hero />
+            <Services />
+            <AgencyIntro />
+          </>
+        ) : isResourcesPage ? (
+          <>
+            <Hero />
+            <FAQ />
+          </>
+        ) : isContactPage ? (
+          <>
+            <Hero />
+            <Contact />
+          </>
+        ) : isIndustriesPage ? (
+          <>
+            <Hero />
+            <Work />
+          </>
+        ) : (
+          <>
+            <Hero />
+            <Approach />
+            <Services />
+            <Work />
+            <Process />
+            <Testimonials />
+            <FAQ />
+            <CtaBanner />
+            <Contact />
+          </>
+        )}
       </main>
       <Footer />
       <WhatsAppButton />

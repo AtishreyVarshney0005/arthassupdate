@@ -2,6 +2,7 @@ import { useState } from "react";
 import Logo from "./Logo";
 import Icon from "./Icon";
 import { nav, site } from "../data/content";
+import { resolveSiteHref } from "../utils/navigation";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -12,13 +13,21 @@ export default function Header() {
         <Logo />
         <nav id="primary-navigation" className={`nav ${open ? "is-open" : ""}`} aria-label="Primary">
           {nav.map((n) => (
-            <a key={n.label} href={n.href} onClick={() => setOpen(false)}>{n.label}</a>
+            <a
+              key={n.label}
+              href={resolveSiteHref(n.href)}
+              target={n.target}
+              rel={n.target === "_blank" ? "noopener noreferrer" : undefined}
+              onClick={() => setOpen(false)}
+            >
+              {n.label}
+            </a>
           ))}
-          <a className="btn btn-primary nav-cta-mobile" href={site.primaryCta.href}>
+          <a className="btn btn-primary nav-cta-mobile" href={resolveSiteHref(site.primaryCta.href)}>
             {site.primaryCta.label} <Icon name="arrow" size={16} />
           </a>
         </nav>
-        <a className="btn btn-primary nav-cta" href={site.primaryCta.href}>
+        <a className="btn btn-primary nav-cta" href={resolveSiteHref(site.primaryCta.href)}>
           {site.primaryCta.label} <Icon name="arrow" size={16} />
         </a>
         <button

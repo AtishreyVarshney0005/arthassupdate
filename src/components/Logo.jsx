@@ -1,8 +1,9 @@
 import { site } from "../data/content";
+import { resolveSiteHref } from "../utils/navigation";
 
 export default function Logo() {
   return (
-    <a className="logo" href="#home" aria-label={`${site.name} home`}>
+    <a className="logo" href={resolveSiteHref("#home")} aria-label={`${site.name} home`}>
       <img className="logo-image" src="/logo.jpeg" alt={`${site.name} — Digital Growth & Creative`} />
     </a>
   );

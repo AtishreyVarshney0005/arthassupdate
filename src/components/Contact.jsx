@@ -35,12 +35,12 @@ export default function Contact() {
           <p className="sub left">{contactForm.intro}</p>
           <ul className="contact-list">
             <li><strong>Service area:</strong> {site.contact.serviceArea}</li>
-            {site.contact.phone && (
-              <li>
-                <strong>Phone:</strong>{" "}
-                <a href={`tel:${site.contact.phone.replace(/[^\d+]/g, "")}`}>{site.contact.phone}</a>
+            {[site.contact.phone, ...site.contact.additionalPhones].filter(Boolean).map((phone, index) => (
+              <li key={phone}>
+                <strong>{index === 0 ? "Phone:" : "Also call:"}</strong>{" "}
+                <a href={`tel:${phone.replace(/[^\d+]/g, "")}`}>{phone}</a>
               </li>
-            )}
+            ))}
             {site.contact.email && (
               <li>
                 <strong>Email:</strong> <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>

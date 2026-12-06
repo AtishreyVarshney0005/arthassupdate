@@ -1,6 +1,7 @@
 import Icon from "./Icon";
 import TypewriterHeading from "./TypewriterHeading";
 import { industries } from "../data/content";
+import { resolveSiteHref } from "../utils/navigation";
 
 function IndustryArtwork({ scene }) {
   if (scene === "education") {
@@ -146,7 +147,7 @@ export default function Work({ projects = industries.items }) {
         </div>
         <div className="work-cta" data-reveal="up">
           <p>Have a goal in mind? Let's find the right way to support your organisation.</p>
-          <a className="btn btn-outline" href="#contact">
+          <a className="btn btn-outline" href={resolveSiteHref("#contact")}>
             {industries.cta} <Icon name="arrow" size={16} />
           </a>
         </div>

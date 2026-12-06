@@ -22,6 +22,7 @@ export const site = {
   },
   contact: {
     phone: "+91 9149104660",
+    additionalPhones: ["+91 96903 35557", "+91 84331 61393"],
     email: "contact@arthass.com",
     whatsapp: "", 
     serviceArea: "Mathura and Agra; remote projects considered where suitable.",
@@ -31,11 +32,11 @@ export const site = {
 
 export const nav = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "#approach" },
-  { label: "Services", href: "#services" },
-  { label: "Industries We Support", href: "#work" },
-  { label: "Resources", href: "#faqs" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/about.html", target: "_blank" },
+  { label: "Services", href: "/services.html", target: "_blank" },
+  { label: "Industries We Support", href: "/industries.html", target: "_blank" },
+  { label: "Resources", href: "/resources.html", target: "_blank" },
+  { label: "Contact", href: "/contact.html", target: "_blank" },
 ];
 
 export const approach = {
@@ -72,6 +73,11 @@ export const approach = {
       text: "We help distribute the right message through suitable channels, measure what happens next and use the evidence to improve the work over time.",
     },
   ],
+};
+
+export const aboutIntro = {
+  heading: "Creative ideas, built for growth",
+  text: "ARTHASS brings planning, creative production and campaign delivery together to help businesses connect with the right audiences. From print and outdoor advertising to social media, search, paid campaigns and web development, we shape the right mix around your goals. Based in Mathura, we support businesses in Agra and nearby markets with reliable, joined-up marketing.",
 };
 
 export const services = {
@@ -155,10 +161,11 @@ export const contactForm = {
 export const footer = {
   quickLinks: [
     { label: "Home", href: "#home" },
-    { label: "Services", href: "#services" },
-    { label: "About", href: "#approach" },
-    { label: "Industries We Support", href: "#work" },
-    { label: "Contact", href: "#contact" },
+    { label: "Services", href: "/services.html", target: "_blank" },
+    { label: "About", href: "/about.html", target: "_blank" },
+    { label: "Resources", href: "/resources.html", target: "_blank" },
+    { label: "Industries We Support", href: "/industries.html", target: "_blank" },
+    { label: "Contact", href: "/contact.html", target: "_blank" },
   ],
   services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Content Systems", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
   education: {

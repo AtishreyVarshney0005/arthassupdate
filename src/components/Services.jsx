@@ -1,6 +1,7 @@
 import Icon from "./Icon";
 import TypewriterHeading from "./TypewriterHeading";
 import { services } from "../data/content";
+import { resolveSiteHref } from "../utils/navigation";
 
 export default function Services() {
   return (
@@ -14,16 +15,16 @@ export default function Services() {
         <div className="service-box-grid">
           {services.items.map((s, index) => (
             <div key={s.title} className="serviceBox" data-reveal="up" data-reveal-order={index}>
-              <a href={s.href} className="service-icon" aria-label={`Explore ${s.title}`}>
+              <a href={resolveSiteHref(s.href)} className="service-icon" aria-label={`Explore ${s.title}`}>
                 <span><Icon name={s.icon} size={24} /></span>
               </a>
               <div className="service-content">
-                <a href={s.href}>
+                <a href={resolveSiteHref(s.href)}>
                   <h3 className="service-box-heading">{s.title}</h3>
                   <p className="description">{s.text}</p>
                 </a>
                 <a
-                  href={s.href}
+                  href={resolveSiteHref(s.href)}
                   className="read-more"
                   aria-label={`Read more about ${s.title}`}
                   title="Read More"
