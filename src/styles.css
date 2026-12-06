@@ -2047,7 +2047,7 @@ body { background: #fffdfa; }
 .service-box-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 46px 18px;
+  gap: 64px 18px;
   padding-top: 34px;
 }
 .serviceBox {
@@ -2099,8 +2099,8 @@ body { background: #fffdfa; }
   background: linear-gradient(145deg, #b68038, #e1c18a);
 }
 .service-content {
-  position: relative;
-  height: 100%;
+  position: static;
+  height: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2122,7 +2122,7 @@ body { background: #fffdfa; }
 }
 .read-more {
   position: absolute;
-  bottom: -20px;
+  bottom: -19px;
   left: 50%;
   width: 38px;
   height: 38px;
@@ -2150,7 +2150,7 @@ body { background: #fffdfa; }
 @media (max-width: 640px) {
   .service-box-grid {
     grid-template-columns: minmax(0, 1fr);
-    gap: 44px;
+    gap: 54px;
   }
   .serviceBox {
     min-height: 220px;
