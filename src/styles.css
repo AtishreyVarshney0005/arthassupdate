@@ -145,6 +145,74 @@ button { font: inherit; cursor: pointer; }
 .icon-box.red { background: linear-gradient(135deg, #c68170, #99564a); }
 .icon-box.green { background: linear-gradient(135deg, #78a086, #4d725c); }
 
+.why-choose-block { margin-top: 40px; }
+.why-choose-block .section-title { margin: 0 0 22px; }
+.why-choose-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.why-choose-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 14px 16px;
+  border: 1px solid #ecdfc8;
+  border-radius: 12px;
+  background: #fff;
+  color: #393126;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.why-choose-list li span {
+  flex: 0 0 auto;
+  color: #a66b20;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+.about-values-card {
+  padding: 24px;
+  border: 1px solid #ecdfc8;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fff, #faf7ef);
+}
+.about-values-number {
+  display: block;
+  margin-bottom: 8px;
+  color: #a66b20;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.about-values-card h3 {
+  margin: 0 0 10px;
+  color: #201a12;
+  font-size: 17px;
+}
+.about-values-card p {
+  margin: 0;
+  color: #686052;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.about-values-card .about-values-lead {
+  margin-bottom: 8px;
+  color: #8a672f;
+  font-weight: 700;
+}
+
 .purpose-block {
   margin-top: 38px;
   padding-top: 30px;
@@ -242,10 +310,15 @@ button { font: inherit; cursor: pointer; }
 @media (max-width: 860px) {
   .purpose-grid { grid-template-columns: 1fr; }
   .purpose-card { min-height: 0; }
+  .why-choose-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
   .purpose-block { margin-top: 28px; padding-top: 24px; }
+  .why-choose-block { margin-top: 30px; }
+  .why-choose-list { grid-template-columns: 1fr; }
+  .about-values-grid { grid-template-columns: 1fr; margin-top: 30px; }
+  .about-values-card { padding: 20px; }
   .purpose-heading { gap: 10px; }
   .purpose-logo { width: 40px; height: 40px; }
   .purpose-card {

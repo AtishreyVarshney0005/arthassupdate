@@ -34,7 +34,7 @@ export default function Hero() {
     const phrase = heroPhrases[phraseIndex];
     const isComplete = displayedPhrase === phrase;
     const isEmpty = displayedPhrase.length === 0;
-    const delay = !isDeleting && isComplete ? 1500 : isDeleting ? 55 : 95;
+    const delay = !isDeleting && isComplete ? 1800 : isDeleting ? 100 : 150;
 
     const timeoutId = window.setTimeout(() => {
       if (isComplete && !isDeleting) {

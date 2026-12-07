@@ -12,6 +12,7 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollReveal from "./components/ScrollReveal";
 import WhatsAppButton from "./components/WhatsAppButton";
+import { aboutPageIntro } from "./data/content";
 
 export default function App() {
   const isAboutPage = window.location.pathname === "/about.html";
@@ -28,7 +29,8 @@ export default function App() {
         {isAboutPage ? (
           <>
             <Hero />
-            <Approach />
+            <AgencyIntro content={aboutPageIntro} />
+            <Approach showAboutContent />
           </>
         ) : isServicesPage ? (
           <>

@@ -2,7 +2,7 @@ import Icon from "./Icon";
 import TypewriterHeading from "./TypewriterHeading";
 import { approach } from "../data/content";
 
-export default function Approach() {
+export default function Approach({ showAboutContent = false }) {
   return (
     <section className="section" id="approach">
       <div className="container">
@@ -17,6 +17,29 @@ export default function Approach() {
             </article>
           ))}
         </div>
+        <div className="why-choose-block">
+          <TypewriterHeading className="section-title">{approach.whyChooseHeading}</TypewriterHeading>
+          <ul className="why-choose-list">
+            {approach.whyChoose.map((reason) => (
+              <li key={reason} data-reveal="up">
+                <span aria-hidden="true">✓</span>
+                {reason}
+              </li>
+            ))}
+          </ul>
+        </div>
+        {showAboutContent && (
+          <div className="about-values-grid">
+            {approach.aboutSections.map((item, index) => (
+              <article className="about-values-card" key={item.title} data-reveal="up">
+                <span className="about-values-number">0{index + 1}</span>
+                <h3>{item.title}</h3>
+                {item.lead && <p className="about-values-lead">{item.lead}</p>}
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        )}
         <div className="purpose-block">
           <div className="purpose-heading" data-reveal="up">
             <img className="purpose-logo" src="/tablogo.jpeg" alt="ARTHASS" />

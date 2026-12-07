@@ -42,6 +42,42 @@ export const nav = [
 export const approach = {
   eyebrow: "The ARTHASS approach",
   heading: "One connected system. Three growth engines.",
+  whyChooseHeading: "Why Choose ARTHASS?",
+  whyChoose: [
+    "Creative & Innovative Thinking",
+    "Customized Digital Solutions",
+    "Quality-Driven Approach",
+    "Modern Technology & Design",
+    "Client-Focused Partnership",
+    "Growth-Oriented Strategies",
+  ],
+  aboutSections: [
+    {
+      title: "What Makes Us Different?",
+      text: "We bring creativity, technology, and business understanding together to deliver digital solutions that make a difference. Every project is an opportunity to create something meaningful, memorable, and impactful.",
+    },
+    {
+      title: "Our Philosophy",
+      text: "We believe great digital experiences begin with great ideas. Our philosophy is simple: understand the vision, create with purpose, and deliver with excellence. Every detail matters, and every brand deserves a unique identity.",
+    },
+    {
+      title: "What We Believe In",
+      text: "Creativity without limits, innovation without compromise, and quality in every detail. We believe in building meaningful relationships, embracing new possibilities, and creating work that delivers lasting value.",
+    },
+    {
+      title: "Turning Ideas Into Impact",
+      text: "Every great achievement starts with an idea. We transform concepts into creative identities, engaging websites, and powerful digital campaigns that help businesses move forward with confidence.",
+    },
+    {
+      title: "Our Creative Approach",
+      lead: "Listen. Understand. Imagine. Create. Deliver.",
+      text: "We follow a thoughtful creative process that puts your goals first. From the initial concept to the final execution, we focus on details that make your brand stand out.",
+    },
+    {
+      title: "A Partnership That Matters",
+      text: "Your success is more than a project milestone for us. We believe in long-term partnerships built on trust, transparency, collaboration, and a shared commitment to achieving bigger goals.",
+    },
+  ],
   visionMissionEyebrow: "Where we are headed",
   vision: {
     icon: "eye",
@@ -78,6 +114,13 @@ export const approach = {
 export const aboutIntro = {
   heading: "Creative ideas, built for growth",
   text: "ARTHASS brings planning, creative production and campaign delivery together to help businesses connect with the right audiences. From print and outdoor advertising to social media, search, paid campaigns and web development, we shape the right mix around your goals. Based in Mathura, we support businesses in Agra and nearby markets with reliable, joined-up marketing.",
+};
+
+export const aboutPageIntro = {
+  heading: "Behind Every Great Brand, There's a Creative Vision.",
+  text: "We turn ambitious ideas into meaningful digital experiences. At ARTHASS, creativity meets technology to shape how businesses look, connect, and grow in the digital world.",
+  slogan: "Ideas That Inspire. Designs That Speak. Strategies That Deliver.",
+  closing: "We don't just build digital solutions; we create experiences that leave a lasting impression.",
 };
 
 export const services = {
