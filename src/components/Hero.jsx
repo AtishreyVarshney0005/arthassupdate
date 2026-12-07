@@ -67,7 +67,7 @@ export default function Hero() {
           <h2 className="hero-subheading">We Will Be Your Backbone</h2>
           <p>ARTHASS connects strategy, creative production and performance marketing to help educational institutions strengthen their digital presence, communicate their value and attract relevant audiences. We build connected marketing systems around your goals not disconnected activities.</p>
           <div className="hero-actions">
-            <a className="btn btn-primary btn-lg" href={site.primaryCta.href}>
+            <a className="btn btn-primary btn-lg" href={site.primaryCta.href} target="_blank" rel="noopener noreferrer">
               {site.primaryCta.label} <Icon name="arrow" size={16} />
             </a>
             <a className="btn btn-ghost btn-lg" href="#work">

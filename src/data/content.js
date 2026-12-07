@@ -8,12 +8,16 @@ import itImage from "../../it.png";
 import pharmaceuticalImage from "../../Pharmacueticals.png";
 import foodImage from "../../food.png";
 
+const contactPhone = "+91 9149104660";
+const growthConsultationMessage = "Hello ARTHASS! I'd like to book a growth consultation. Please share the details.";
+const growthConsultationHref = `https://wa.me/${contactPhone.replace(/\D/g, "")}?text=${encodeURIComponent(growthConsultationMessage)}`;
+
 export const site = {
   name: "ARTHASS",
   descriptor: "Digital Growth & Creative",
   tagline: "Strategy. Production. Performance.",
   footerLine: "For a smarter, stronger digital presence.",
-  primaryCta: { label: "Book a Growth Consultation", href: "#contact" },
+  primaryCta: { label: "Book a Growth Consultation", href: growthConsultationHref },
   social: {
     facebook: "https://www.facebook.com/share/1VNBVPMx3A/",
     instagram: "https://www.instagram.com/arthass.digital?exln=aHp3YmV4MXdjaHpn",
@@ -21,7 +25,7 @@ export const site = {
     youtube: "#", 
   },
   contact: {
-    phone: "+91 9149104660",
+    phone: contactPhone,
     additionalPhones: ["+91 96903 35557", "+91 84331 61393"],
     email: "contact@arthass.com",
     whatsapp: "", 
@@ -32,11 +36,11 @@ export const site = {
 
 export const nav = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "/about.html", target: "_blank" },
-  { label: "Services", href: "/services.html", target: "_blank" },
-  { label: "Industries We Support", href: "/industries.html", target: "_blank" },
-  { label: "Resources", href: "/resources.html", target: "_blank" },
-  { label: "Contact", href: "/contact.html", target: "_blank" },
+  { label: "About", href: "/about.html" },
+  { label: "Services", href: "/services.html" },
+  { label: "Industries We Support", href: "/industries.html" },
+  { label: "Resources", href: "/resources.html" },
+  { label: "Contact", href: "/contact.html" },
 ];
 
 export const approach = {
@@ -126,6 +130,24 @@ export const aboutPageIntro = {
 export const services = {
   heading: "Everything you need to grow digitally",
   sub: "Explore our complete range of strategy, development, advertising and creative services. Choose what you need, or let us connect the right mix around your goals.",
+  contentSections: [
+    {
+      title: "Our Work Process",
+      text: "Every successful project begins with understanding your vision and business objectives. At ARTHASS, we follow a structured approach that includes understanding your requirements, planning the right strategy, designing and developing solutions, refining every detail, and delivering a polished final result. Our goal is to make every step smooth, transparent, and effective.",
+    },
+    {
+      title: "Why Our Approach Matters",
+      text: "We believe every business is unique and deserves a solution that reflects its individual goals. Instead of following a one-size-fits-all approach, we focus on understanding your challenges, identifying opportunities, and creating customized strategies that deliver meaningful value and support long-term business growth.",
+    },
+    {
+      title: "What You Can Expect",
+      text: "Working with ARTHASS means receiving personalized attention, creative thinking, reliable execution, and transparent communication. We focus on quality at every stage, use modern technologies, and ensure that every solution is aligned with your expectations, business requirements, and future goals.",
+    },
+    {
+      title: "Our Commitment",
+      text: "At ARTHASS, we are committed to building relationships based on trust, quality, and collaboration. We value every project and work with dedication to meet client expectations. Our focus goes beyond project delivery; we aim to provide dependable support, continuous improvement, and lasting value to every business we work with.",
+    },
+  ],
   items: [
     { icon: "compass", tone: "violet", title: "Growth Strategy", text: "Build a clearer plan for your marketing: audience, message, channel priorities and measurable objectives.", href: "#contact" },
     { icon: "camera", tone: "red", title: "Creative Production", text: "Photography, video, reels, campaign assets and brand content that tell your story.", href: "#contact" },
@@ -145,6 +167,11 @@ export const services = {
 export const industries = {
   heading: "Industries We Support",
   sub: "We create focused strategy, production and digital growth capabilities for organisations across specialised industries.",
+  introHeading: "Every Industry Has a Vision. We Give It a Digital Direction.",
+  introText: "From ambitious startups to established enterprises, ARTHASS empowers businesses across industries with creative thinking, powerful technology, and result-driven digital solutions. We don't just understand businesses — we understand what it takes to make them stand out, scale faster, and lead with confidence.",
+  introTagline: "Different Industries. Unique Challenges. One Creative Partner.",
+  closingHeading: "Your Industry. Our Innovation. Your Growth.",
+  closingText: "No matter where your business stands today, we're here to help you take it further.",
   cta: "Discuss a project",
   items: [
     { title: "Education Growth Marketing", tags: "Strategy | Creative | Digital", image: educationImage, tone: "violet" },
@@ -185,6 +212,41 @@ export const faqs = {
   ],
 };
 
+export const resources = {
+  heading: "Resources",
+  subheading: "Knowledge That Inspires. Insights That Drive Growth.",
+  intro: "Explore fresh ideas, practical insights, creative inspiration, and digital strategies designed to help businesses make smarter decisions and stay ahead in an evolving digital world.",
+  topics: [
+    {
+      title: "Digital Insights",
+      text: "Discover valuable perspectives on digital transformation, online business growth, emerging technologies, and the latest industry developments.",
+    },
+    {
+      title: "Marketing & Growth Guides",
+      text: "Explore practical marketing strategies, advertising insights, lead generation techniques, and tips to build a stronger online presence.",
+    },
+    {
+      title: "Design & Creative Inspiration",
+      text: "Get inspired by modern design trends, brand identity ideas, creative campaigns, and visual storytelling.",
+    },
+    {
+      title: "Technology & Innovation",
+      text: "Stay informed about modern technologies, website development trends, AI innovations, automation, and digital solutions.",
+    },
+    {
+      title: "Tips & Tutorials",
+      text: "Learn through practical guides, step-by-step tutorials, and useful resources that simplify digital concepts.",
+    },
+    {
+      title: "Industry Updates",
+      text: "Keep up with changing digital trends, new opportunities, business developments, and innovations shaping the future.",
+    },
+  ],
+  closingHeading: "Explore. Learn. Innovate. Grow.",
+  closingText: "The digital world never stands still. Stay curious, explore new possibilities, and discover ideas that move your business forward.",
+  signature: "ARTHASS – Your Gateway to Digital Knowledge.",
+};
+
 export const cta = {
   heading: "Ready to Take Your Digital Growth to the Next Level?",
   body: "Tell us what growth needs to look like for your business. Share your current challenge and the outcome you want to improve.",
@@ -204,11 +266,11 @@ export const contactForm = {
 export const footer = {
   quickLinks: [
     { label: "Home", href: "#home" },
-    { label: "Services", href: "/services.html", target: "_blank" },
-    { label: "About", href: "/about.html", target: "_blank" },
-    { label: "Resources", href: "/resources.html", target: "_blank" },
-    { label: "Industries We Support", href: "/industries.html", target: "_blank" },
-    { label: "Contact", href: "/contact.html", target: "_blank" },
+    { label: "Services", href: "/services.html" },
+    { label: "About", href: "/about.html" },
+    { label: "Resources", href: "/resources.html" },
+    { label: "Industries We Support", href: "/industries.html" },
+    { label: "Contact", href: "/contact.html" },
   ],
   services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Content Systems", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
   education: {

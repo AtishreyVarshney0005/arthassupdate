@@ -101,7 +101,7 @@ function IndustryArtwork({ scene }) {
 
 // Pass approved real projects via the `projects` prop later:
 // [{ title, tags, image, tone }]
-export default function Work({ projects = industries.items }) {
+export default function Work({ projects = industries.items, showIndustryDetails = false }) {
   return (
     <section className="section section-tight" id="work">
       <div className="container">
@@ -110,6 +110,13 @@ export default function Work({ projects = industries.items }) {
           <TypewriterHeading className="section-title">{industries.heading}</TypewriterHeading>
           <p className="sub">{industries.sub}</p>
         </div>
+        {showIndustryDetails && (
+          <div className="industry-intro" data-reveal="up">
+            <h3>{industries.introHeading}</h3>
+            <p>{industries.introText}</p>
+            <strong>{industries.introTagline}</strong>
+          </div>
+        )}
         <div className="work-row">
           <div className="work-grid">
             {projects.map((p, index) => (
@@ -145,6 +152,12 @@ export default function Work({ projects = industries.items }) {
             ))}
           </div>
         </div>
+        {showIndustryDetails && (
+          <div className="industries-closing" data-reveal="up">
+            <h3>{industries.closingHeading}</h3>
+            <p>{industries.closingText}</p>
+          </div>
+        )}
         <div className="work-cta" data-reveal="up">
           <p>Have a goal in mind? Let's find the right way to support your organisation.</p>
           <a className="btn btn-outline" href={resolveSiteHref("#contact")}>

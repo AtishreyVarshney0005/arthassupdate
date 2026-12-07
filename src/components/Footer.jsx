@@ -21,8 +21,6 @@ export default function Footer() {
             <li key={l.label}>
               <a
                 href={resolveSiteHref(l.href)}
-                target={l.target}
-                rel={l.target === "_blank" ? "noopener noreferrer" : undefined}
               >
                 {l.label}
               </a>
@@ -33,7 +31,7 @@ export default function Footer() {
           <h4>Our Services</h4>
           <ul>{footer.services.map((s) => (
             <li key={s}>
-              <a href="/services.html" target="_blank" rel="noopener noreferrer">{s}</a>
+              <a href="/services.html">{s}</a>
             </li>
           ))}</ul>
         </div>

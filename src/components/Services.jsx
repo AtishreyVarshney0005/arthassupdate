@@ -3,7 +3,7 @@ import TypewriterHeading from "./TypewriterHeading";
 import { services } from "../data/content";
 import { resolveSiteHref } from "../utils/navigation";
 
-export default function Services() {
+export default function Services({ showContentSections = false }) {
   return (
     <section className="section section-tight" id="services">
       <div className="container">
@@ -35,6 +35,17 @@ export default function Services() {
             </div>
           ))}
         </div>
+        {showContentSections && (
+          <div className="service-info-grid">
+            {services.contentSections.map((item, index) => (
+              <article className="service-info-card" key={item.title} data-reveal="up">
+                <span className="service-info-number">{String(index + 1).padStart(2, "0")}</span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

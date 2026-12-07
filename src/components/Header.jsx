@@ -16,18 +16,16 @@ export default function Header() {
             <a
               key={n.label}
               href={resolveSiteHref(n.href)}
-              target={n.target}
-              rel={n.target === "_blank" ? "noopener noreferrer" : undefined}
               onClick={() => setOpen(false)}
             >
               {n.label}
             </a>
           ))}
-          <a className="btn btn-primary nav-cta-mobile" href={resolveSiteHref(site.primaryCta.href)}>
+          <a className="btn btn-primary nav-cta-mobile" href={resolveSiteHref(site.primaryCta.href)} target="_blank" rel="noopener noreferrer">
             {site.primaryCta.label} <Icon name="arrow" size={16} />
           </a>
         </nav>
-        <a className="btn btn-primary nav-cta" href={resolveSiteHref(site.primaryCta.href)}>
+        <a className="btn btn-primary nav-cta" href={resolveSiteHref(site.primaryCta.href)} target="_blank" rel="noopener noreferrer">
           {site.primaryCta.label} <Icon name="arrow" size={16} />
         </a>
         <button

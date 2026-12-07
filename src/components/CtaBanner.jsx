@@ -1,5 +1,5 @@
 import Icon from "./Icon";
-import { cta } from "../data/content";
+import { cta, site } from "../data/content";
 
 export default function CtaBanner() {
   return (
@@ -9,7 +9,7 @@ export default function CtaBanner() {
           <h2>{cta.heading}</h2>
           <p>{cta.body}</p>
         </div>
-        <a className="btn btn-primary btn-lg" href="#contact">
+        <a className="btn btn-primary btn-lg" href={site.primaryCta.href} target="_blank" rel="noopener noreferrer">
           {cta.button} <Icon name="arrow" size={16} />
         </a>
         <svg className="cta-chart" viewBox="0 0 200 120" aria-hidden="true">

@@ -2,6 +2,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import AgencyIntro from "./components/AgencyIntro";
 import Approach from "./components/Approach";
+import Resources from "./components/Resources";
 import Services from "./components/Services";
 import Work from "./components/Work";
 import Process from "./components/Process";
@@ -35,12 +36,13 @@ export default function App() {
         ) : isServicesPage ? (
           <>
             <Hero />
-            <Services />
+            <Services showContentSections />
             <AgencyIntro />
           </>
         ) : isResourcesPage ? (
           <>
             <Hero />
+            <Resources />
             <FAQ />
           </>
         ) : isContactPage ? (
@@ -51,7 +53,7 @@ export default function App() {
         ) : isIndustriesPage ? (
           <>
             <Hero />
-            <Work />
+            <Work showIndustryDetails />
           </>
         ) : (
           <>
