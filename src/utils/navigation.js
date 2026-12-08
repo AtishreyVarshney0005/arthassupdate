@@ -7,7 +7,16 @@ export function resolveSiteHref(href) {
       "/resources.html",
       "/contact.html",
       "/industries.html",
+      "/blog.html",
     ].includes(window.location.pathname) &&
+    href.startsWith("#")
+  ) {
+    return `/${href}`;
+  }
+
+  if (
+    typeof window !== "undefined" &&
+    window.location.pathname.startsWith("/blog/") &&
     href.startsWith("#")
   ) {
     return `/${href}`;

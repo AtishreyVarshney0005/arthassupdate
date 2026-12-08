@@ -39,6 +39,7 @@ export const nav = [
   { label: "About", href: "/about.html" },
   { label: "Services", href: "/services.html" },
   { label: "Industries We Support", href: "/industries.html" },
+  { label: "Blog", href: "/blog.html" },
   { label: "Resources", href: "/resources.html" },
   { label: "Contact", href: "/contact.html" },
 ];
@@ -268,6 +269,7 @@ export const footer = {
     { label: "Home", href: "#home" },
     { label: "Services", href: "/services.html" },
     { label: "About", href: "/about.html" },
+    { label: "Blog", href: "/blog.html" },
     { label: "Resources", href: "/resources.html" },
     { label: "Industries We Support", href: "/industries.html" },
     { label: "Contact", href: "/contact.html" },

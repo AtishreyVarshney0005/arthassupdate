@@ -14,13 +14,17 @@ import Footer from "./components/Footer";
 import ScrollReveal from "./components/ScrollReveal";
 import WhatsAppButton from "./components/WhatsAppButton";
 import { aboutPageIntro } from "./data/content";
+import { BlogArticle, BlogPage } from "./components/Blog";
 
 export default function App() {
-  const isAboutPage = window.location.pathname === "/about.html";
-  const isServicesPage = window.location.pathname === "/services.html";
-  const isResourcesPage = window.location.pathname === "/resources.html";
-  const isContactPage = window.location.pathname === "/contact.html";
-  const isIndustriesPage = window.location.pathname === "/industries.html";
+  const pathname = window.location.pathname;
+  const isAboutPage = pathname === "/about.html";
+  const isServicesPage = pathname === "/services.html";
+  const isResourcesPage = pathname === "/resources.html";
+  const isContactPage = pathname === "/contact.html";
+  const isIndustriesPage = pathname === "/industries.html";
+  const isBlogPage = pathname === "/blog.html";
+  const articleSlug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 
   return (
     <>
@@ -55,6 +59,10 @@ export default function App() {
             <Hero />
             <Work showIndustryDetails />
           </>
+        ) : isBlogPage ? (
+          <BlogPage />
+        ) : articleSlug ? (
+          <BlogArticle slug={articleSlug} />
         ) : (
           <>
             <Hero />
