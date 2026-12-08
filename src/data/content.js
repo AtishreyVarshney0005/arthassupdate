@@ -4,7 +4,7 @@ import realEstateImage from "../../Real State.jpeg";
 import textileImage from "../../Textile.jpeg";
 import jewelleryImage from "../../Jwellwery.jpeg";
 import solarImage from "../../Solar Power.jpeg";
-import itImage from "../../it.jpeg";
+import itImage from "../../IT.jpeg";
 import pharmaceuticalImage from "../../Pharmacueticals.jpeg";
 import foodImage from "../../food.jpeg";
 
