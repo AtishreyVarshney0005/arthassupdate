@@ -1,12 +1,12 @@
-import educationImage from "../../Education.png";
-import hospitalityImage from "../../Toursism.png";
-import realEstateImage from "../../Real State.png";
-import textileImage from "../../Textile.png";
-import jewelleryImage from "../../Jwellwery.png";
-import solarImage from "../../Solar Power.png";
-import itImage from "../../it.png";
-import pharmaceuticalImage from "../../Pharmacueticals.png";
-import foodImage from "../../food.png";
+import educationImage from "../../Education.jpeg";
+import hospitalityImage from "../../Toursism.jpeg";
+import realEstateImage from "../../Real State.jpeg";
+import textileImage from "../../Textile.jpeg";
+import jewelleryImage from "../../Jwellwery.jpeg";
+import solarImage from "../../Solar Power.jpeg";
+import itImage from "../../it.jpeg";
+import pharmaceuticalImage from "../../Pharmacueticals.jpeg";
+import foodImage from "../../food.jpeg";
 
 const contactPhone = "+91 9149104660";
 const growthConsultationMessage = "Hello ARTHASS! I'd like to book a growth consultation. Please share the details.";
