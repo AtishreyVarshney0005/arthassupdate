@@ -6,7 +6,7 @@ import jewelleryImage from "../../Jwellwery.jpeg";
 import solarImage from "../../Solar Power.jpeg";
 import itImage from "../../IT.jpeg";
 import pharmaceuticalImage from "../../Pharmacueticals.jpeg";
-import foodImage from "../../food.jpeg";
+import foodImage from "../../Food.jpeg";
 
 const contactPhone = "+91 9149104660";
 const growthConsultationMessage = "Hello ARTHASS! I'd like to book a growth consultation. Please share the details.";
