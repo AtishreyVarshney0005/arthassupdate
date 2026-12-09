@@ -5,12 +5,12 @@ import { site } from "../data/content";
 const heroPhrases = ["ANALYSE", "DESIGN", "CREATE", "PUBLISH"];
 
 const creativeTiles = [
-  { description: "We design — ARTHASS branding on a laptop", position: "0% 0%" },
-  { description: "Grow your business digitally — ARTHASS billboard", position: "100.7% 0%" },
-  { description: "Stay ahead with powerful media solutions", position: "0% 53.1%" },
-  { description: "Your brand, our strategy", position: "100.7% 53.1%" },
-  { description: "Digital growth partner for your business", position: "0% 103.1%" },
-  { description: "Advertising that delivers", position: "100.7% 103.1%" },
+  { image: "/hero-1.jpeg" },
+  { image: "/hero-2.jpeg" },
+  { image: "/hero-3.jpeg" },
+  { image: "/hero-4.jpeg" },
+  { image: "/hero-5.jpeg" },
+  { image: "/hero-6.jpeg" },
 ];
 
 const heroServices = [
@@ -82,9 +82,10 @@ export default function Hero() {
           {creativeTiles.map((tile, index) => (
             <div
               className={`hero-creative-tile hero-creative-tile-${index + 1}`}
-              key={tile.description}
-              style={{ backgroundPosition: tile.position }}
-            />
+              key={tile.image}
+            >
+              <img src={tile.image} alt="" />
+            </div>
           ))}
           <span className="hero-wall-spark hero-wall-spark-one">✦</span>
           <span className="hero-wall-spark hero-wall-spark-two">✦</span>
