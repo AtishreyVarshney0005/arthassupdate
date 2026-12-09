@@ -7,6 +7,7 @@ export function resolveSiteHref(href) {
       "/resources.html",
       "/contact.html",
       "/industries.html",
+      "/clients.html",
       "/blog.html",
     ].includes(window.location.pathname) &&
     href.startsWith("#")

@@ -1387,13 +1387,33 @@ body { background: #fffdfa; }
 }
 .client-heading { text-align: center; margin-bottom: 26px; }
 .client-heading .section-title { margin-top: 8px; }
-.client-logo-grid {
+.client-logo-marquee {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 14px;
+  gap: 28px;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%);
 }
-.client-logo:nth-child(19) { grid-column-start: 2; }
+.client-logo-track-row {
+  overflow: hidden;
+  width: 100%;
+}
+.client-logo-track {
+  display: flex;
+  width: max-content;
+  gap: 14px;
+  will-change: transform;
+}
+.client-logo-track-row-1 .client-logo-track {
+  animation: client-marquee-left 24s linear infinite;
+}
+.client-logo-track-row-2 .client-logo-track {
+  animation: client-marquee-right 24s linear infinite;
+}
+.client-logo-track-row-3 .client-logo-track {
+  animation: client-marquee-left 27s linear infinite;
+}
 .client-logo {
+  flex: 0 0 clamp(118px, 10.5vw, 150px);
   min-height: 100px;
   display: grid;
   place-items: center;
@@ -1420,6 +1440,15 @@ body { background: #fffdfa; }
 .client-logo:focus-within img {
   transform: scale(1.06);
 }
+
+@keyframes client-marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - 7px)); }
+}
+@keyframes client-marquee-right {
+  from { transform: translateX(calc(-50% - 7px)); }
+  to { transform: translateX(0); }
+}
 .client-metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1445,10 +1474,9 @@ body { background: #fffdfa; }
 
 @media (max-width: 640px) {
   .client-trust { padding: 42px 0 38px; }
-  .client-logo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
-  .client-logo:nth-child(19) { grid-column-start: auto; }
-  .client-logo:nth-child(22) { grid-column-start: 2; }
-  .client-logo { min-height: 78px; padding: 10px; }
+  .client-logo-marquee { gap: 18px; }
+  .client-logo-track { gap: 9px; }
+  .client-logo { flex-basis: 112px; min-height: 78px; padding: 10px; }
   .client-logo img { height: 56px; }
   .client-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
   .client-metric:nth-child(3) { border-left: 0; }
@@ -1457,7 +1485,13 @@ body { background: #fffdfa; }
 
 @media (prefers-reduced-motion: reduce) {
   .client-logo,
-  .client-logo img { transition: none; }
+  .client-logo img,
+  .client-logo-track { transition: none; }
+  .client-logo-track-row-1 .client-logo-track,
+  .client-logo-track-row-2 .client-logo-track,
+  .client-logo-track-row-3 .client-logo-track {
+    animation: none;
+  }
 }
 
 #services, #faqs, #contact,

@@ -16,6 +16,7 @@ export default defineConfig({
         resources: "resources.html",
         contact: "contact.html",
         industries: "industries.html",
+        clients: "clients.html",
         blog: "blog.html",
         ...blogPostInputs,
       },

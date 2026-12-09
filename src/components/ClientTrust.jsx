@@ -23,6 +23,9 @@ import clientLogo101 from "../../Logo/101.jpeg";
 import clientLogo102 from "../../Logo/102.png";
 import clientLogo103 from "../../Logo/103.png";
 import clientLogo104 from "../../Logo/104.jpeg";
+import clientLogo105 from "../../Logo/105.jpeg";
+import clientLogo106 from "../../Logo/106.jpeg";
+import clientLogo107 from "../../Logo/107.jpeg";
 
 const clientLogos = [
   clientLogo1,
@@ -47,6 +50,9 @@ const clientLogos = [
   clientLogo102,
   clientLogo103,
   clientLogo104,
+  clientLogo105,
+  clientLogo106,
+  clientLogo107,
 ];
 
 const metrics = [
@@ -94,6 +100,12 @@ function CountUp({ target, suffix }) {
 }
 
 export default function ClientTrust() {
+  const logoRows = [
+    clientLogos.slice(0, 8),
+    clientLogos.slice(8, 16),
+    clientLogos.slice(16, 25),
+  ];
+
   return (
     <section className="client-trust" id="clients">
       <div className="container">
@@ -101,13 +113,30 @@ export default function ClientTrust() {
           <p className="eyebrow">Trusted partnerships</p>
           <TypewriterHeading className="section-title">Our Diverse Clientele</TypewriterHeading>
         </div>
-        <ul className="client-logo-grid" aria-label="Client logos">
-          {clientLogos.map((logo, index) => (
-            <li className="client-logo" key={logo}>
-              <img src={logo} alt={`Client ${index + 1}`} loading="lazy" />
-            </li>
+        <div className="client-logo-marquee" aria-label="Client logos">
+          {logoRows.map((row, rowIndex) => (
+            <div
+              className={`client-logo-track-row client-logo-track-row-${rowIndex + 1}`}
+              key={`row-${rowIndex}`}
+            >
+              <ul className="client-logo-track">
+                {[...row, ...row].map((logo, index) => (
+                  <li
+                    className="client-logo"
+                    key={`${rowIndex}-${logo}-${index}`}
+                    aria-hidden={index >= row.length ? "true" : undefined}
+                  >
+                    <img
+                      src={logo}
+                      alt={index >= row.length ? "" : `Client ${rowIndex * 8 + index + 1}`}
+                      loading="lazy"
+                    />
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
         <ul className="client-metrics" aria-label="Our experience and service">
           {metrics.map((metric) => (
             <li className="client-metric" key={metric.label}>

@@ -7,6 +7,7 @@ import Services from "./components/Services";
 import Work from "./components/Work";
 import Process from "./components/Process";
 import Testimonials from "./components/Testimonials";
+import ClientTrust from "./components/ClientTrust";
 import FAQ from "./components/FAQ";
 import CtaBanner from "./components/CtaBanner";
 import Contact from "./components/Contact";
@@ -23,6 +24,7 @@ export default function App() {
   const isResourcesPage = pathname === "/resources.html";
   const isContactPage = pathname === "/contact.html";
   const isIndustriesPage = pathname === "/industries.html";
+  const isClientsPage = pathname === "/clients.html";
   const isBlogPage = pathname === "/blog.html";
   const articleSlug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 
@@ -59,6 +61,11 @@ export default function App() {
             <Hero />
             <Work showIndustryDetails />
           </>
+        ) : isClientsPage ? (
+          <>
+            <Hero />
+            <ClientTrust />
+          </>
         ) : isBlogPage ? (
           <BlogPage />
         ) : articleSlug ? (
@@ -69,6 +76,7 @@ export default function App() {
             <Approach />
             <Services />
             <Work />
+            <ClientTrust />
             <Process />
             <Testimonials />
             <FAQ />
