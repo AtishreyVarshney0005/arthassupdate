@@ -9,7 +9,6 @@ import {
   Clock3,
   Mail,
   Search,
-  Sparkles,
 } from "lucide-react";
 import { blogCategories, blogPosts } from "../data/blogPosts";
 import { site } from "../data/content";
@@ -55,29 +54,32 @@ export function BlogCard({ post, featured = false }) {
 
 function BlogHero() {
   return (
-    <section className="blog-hero">
-      <div className="blog-hero-glow" aria-hidden="true" />
-      <div className="container blog-hero-inner">
-        <div className="blog-hero-copy">
-          <span className="blog-eyebrow"><Sparkles size={14} aria-hidden="true" /> The ARTHASS journal</span>
-          <h1>Insights That<br /><span>Inspire Growth</span></h1>
+    <section className="clients-hero" aria-labelledby="blog-hero-heading">
+      <div className="clients-hero-grid" aria-hidden="true" />
+      <div className="clients-hero-glow" aria-hidden="true" />
+      <svg className="clients-hero-cables" aria-hidden="true" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice">
+        <path d="M-40 120 C 300 200, 520 40, 780 90 S 1200 230, 1480 60" fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="1" />
+        <path d="M-40 120 C 300 200, 520 40, 780 90 S 1200 230, 1480 60" fill="none" pathLength="1000" className="clients-signal clients-signal-one" stroke="#e9c98e" strokeWidth="1.5" strokeLinecap="round" opacity="0.7" />
+        <path d="M-40 460 C 320 400, 560 540, 820 480 S 1240 380, 1480 450" fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="1" />
+        <path d="M-40 460 C 320 400, 560 540, 820 480 S 1240 380, 1480 450" fill="none" pathLength="1000" className="clients-signal clients-signal-two" stroke="#e9c98e" strokeWidth="1.5" strokeLinecap="round" opacity="0.7" />
+      </svg>
+      <div className="container clients-hero-inner">
+        <div className="clients-hero-copy">
+          <span className="clients-hero-eyebrow">
+            <span className="live-dot" aria-hidden="true" />
+            The ARTHASS Journal
+          </span>
+          <h1 id="blog-hero-heading">Insights That <em>Inspire Growth</em></h1>
           <p>Fresh thinking on digital, design, and the ideas that help ambitious businesses move forward.</p>
-          <a className="blog-hero-link" href="#latest-insights">Explore the journal <ArrowRight size={17} aria-hidden="true" /></a>
-        </div>
-        <div className="blog-hero-art" aria-label="Ideas, strategy, and digital growth">
-          <div className="blog-art-orbit blog-art-orbit-one" />
-          <div className="blog-art-orbit blog-art-orbit-two" />
-          <div className="blog-art-center">
-            <img src="/logo.webp" alt="ARTHASS" />
-            <span>IDEAS IN MOTION</span>
-          </div>
-          <div className="blog-art-note blog-art-note-top"><span>01</span> Think clearly</div>
-          <div className="blog-art-note blog-art-note-bottom"><span>02</span> Grow intentionally</div>
-          <span className="blog-art-spark blog-art-spark-one">✳</span>
-          <span className="blog-art-spark blog-art-spark-two">✳</span>
+          <a href="#latest-insights" className="clients-hero-button">
+            Explore the Journal
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
         </div>
       </div>
-      <div className="blog-hero-bottom" aria-hidden="true"><span>Strategy</span><i /><span>Creativity</span><i /><span>Digital growth</span></div>
     </section>
   );
 }

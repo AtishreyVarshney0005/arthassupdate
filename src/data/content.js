@@ -123,8 +123,8 @@ export const aboutIntro = {
 };
 
 export const aboutPageIntro = {
-  heading: "Behind Every Great Brand, There's a Creative Vision.",
-  text: "We turn ambitious ideas into meaningful digital experiences. At ARTHASS, creativity meets technology to shape how businesses look, connect, and grow in the digital world.",
+  heading: "Driven by Vision, Engineered for Market Leadership",
+  text: "ARTHASS was founded to turn bold ideas into lasting digital impact. Meet the executive leaders behind our technology, strategy, and client growth results.",
   slogan: "Ideas That Inspire. Designs That Speak. Strategies That Deliver.",
   closing: "We don't just build digital solutions; we create experiences that leave a lasting impression.",
 };
@@ -132,6 +132,10 @@ export const aboutPageIntro = {
 export const services = {
   heading: "Everything you need to grow digitally",
   sub: "Explore our complete range of strategy, development, advertising and creative services. Choose what you need, or let us connect the right mix around your goals.",
+  heroEyebrow: "Our Services",
+  heroHeading: "Services",
+  heroText: "Utilize our services to enhance your comprehension and encourage intelligent interaction. Embrace the capabilities of technology to innovate and secure a competitive advantage, bringing tangible value to your business. Allow us to assist you in progressing towards and attaining your objectives.",
+  heroCta: "Get Your Project",
   contentSections: [
     {
       title: "Our Work Process",
@@ -169,6 +173,9 @@ export const services = {
 export const industries = {
   heading: "Industries We Support",
   sub: "We create focused strategy, production and digital growth capabilities for organisations across specialised industries.",
+  heroEyebrow: "Tailored Sector Expertise",
+  heroHeading: "Industries We Empower",
+  heroText: "From B2B enterprise IT and telecommunications to EdTech LMS portals and high-scale E-Commerce, we tailor growth blueprints to your industry metrics.",
   introHeading: "Every Industry Has a Vision. We Give It a Digital Direction.",
   introText: "From ambitious startups to established enterprises, ARTHASS empowers businesses across industries with creative thinking, powerful technology, and result-driven digital solutions. We don't just understand businesses — we understand what it takes to make them stand out, scale faster, and lead with confidence.",
   introTagline: "Different Industries. Unique Challenges. One Creative Partner.",

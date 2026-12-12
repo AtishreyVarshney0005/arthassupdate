@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import AgencyIntro from "./components/AgencyIntro";
@@ -14,11 +15,14 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollReveal from "./components/ScrollReveal";
 import WhatsAppButton from "./components/WhatsAppButton";
+import ServicesHero from "./components/ServicesHero";
+import IndustriesHero from "./components/IndustriesHero";
 import { aboutPageIntro } from "./data/content";
 import { BlogArticle, BlogPage } from "./components/Blog";
 
 export default function App() {
   const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
+  const isHomePage = pathname === "/" || pathname === "/index.html";
   const isAboutPage = pathname === "/about" || pathname === "/about.html";
   const isServicesPage = pathname === "/services" || pathname === "/services.html";
   const isResourcesPage = pathname === "/resources" || pathname === "/resources.html";
@@ -28,6 +32,10 @@ export default function App() {
   const isBlogPage = pathname === "/blog" || pathname === "/blog.html";
   const articleSlug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 
+  useEffect(() => {
+    document.documentElement.dataset.page = isHomePage ? "home" : "inner";
+  }, [isHomePage]);
+
   return (
     <>
       <ScrollReveal />
@@ -35,19 +43,17 @@ export default function App() {
       <main>
         {isAboutPage ? (
           <>
-            <Hero />
             <AgencyIntro content={aboutPageIntro} />
             <Approach showAboutContent />
           </>
         ) : isServicesPage ? (
           <>
-            <Hero />
+            <ServicesHero />
             <Services showContentSections />
             <AgencyIntro />
           </>
         ) : isResourcesPage ? (
           <>
-            <Hero />
             <Resources />
             <FAQ />
           </>
@@ -57,12 +63,11 @@ export default function App() {
           </>
         ) : isIndustriesPage ? (
           <>
-            <Hero />
+            <IndustriesHero />
             <Work showIndustryDetails />
           </>
         ) : isClientsPage ? (
           <>
-            <Hero />
             <ClientTrust />
           </>
         ) : isBlogPage ? (
@@ -75,12 +80,12 @@ export default function App() {
             <Approach />
             <Services />
             <Work />
-            <ClientTrust />
+            <ClientTrust showHero={false} />
             <Process />
             <Testimonials />
             <FAQ />
             <CtaBanner />
-            <Contact />
+            <Contact showHero={false} />
           </>
         )}
       </main>

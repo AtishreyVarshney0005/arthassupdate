@@ -2,7 +2,7 @@ import { useState } from "react";
 import TypewriterHeading from "./TypewriterHeading";
 import { contactForm, site } from "../data/content";
 
-export default function Contact() {
+export default function Contact({ showHero = true }) {
   const [status, setStatus] = useState("idle");
 
   function onSubmit(e) {
@@ -26,26 +26,37 @@ export default function Contact() {
 
   return (
     <>
-      <section className="contact-hero" aria-labelledby="contact-hero-heading">
-        <div className="contact-hero-beam" aria-hidden="true" />
-        <div className="contact-hero-orb" aria-hidden="true" />
-        <div className="container contact-hero-inner">
-          <div className="contact-hero-badge">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M13 2a9 9 0 0 1 9 9" />
-              <path d="M13 6a5 5 0 0 1 5 5" />
-              <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
-            </svg>
-            <span>Direct Executive Support</span>
+      {showHero && (
+      <section className="clients-hero" aria-labelledby="contact-hero-heading">
+        <div className="clients-hero-grid" aria-hidden="true" />
+        <div className="clients-hero-glow" aria-hidden="true" />
+        <svg className="clients-hero-cables" aria-hidden="true" viewBox="0 0 1440 560" preserveAspectRatio="xMidYMid slice">
+          <path d="M-40 120 C 300 200, 520 40, 780 90 S 1200 230, 1480 60" fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="1" />
+          <path d="M-40 120 C 300 200, 520 40, 780 90 S 1200 230, 1480 60" fill="none" pathLength="1000" className="clients-signal clients-signal-one" stroke="#e9c98e" strokeWidth="1.5" strokeLinecap="round" opacity="0.7" />
+          <path d="M-40 460 C 320 400, 560 540, 820 480 S 1240 380, 1480 450" fill="none" stroke="rgba(255,255,255,0.07)" strokeWidth="1" />
+          <path d="M-40 460 C 320 400, 560 540, 820 480 S 1240 380, 1480 450" fill="none" pathLength="1000" className="clients-signal clients-signal-two" stroke="#e9c98e" strokeWidth="1.5" strokeLinecap="round" opacity="0.7" />
+        </svg>
+        <div className="container clients-hero-inner">
+          <div className="clients-hero-copy">
+            <span className="clients-hero-eyebrow">
+              <span className="live-dot" aria-hidden="true" />
+              Direct Executive Support
+            </span>
+            <h1 id="contact-hero-heading">
+              Let's Build Your <em>Growth Blueprint</em>
+            </h1>
+            <p>Schedule your free 30-minute diagnostic session or contact our team directly for immediate assistance.</p>
+            <a href="#contact" className="clients-hero-button">
+              Start a Conversation
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+              </svg>
+            </a>
           </div>
-          <h1 id="contact-hero-heading">
-            Let's Build Your <span>Growth Blueprint</span>
-          </h1>
-          <p>
-            Schedule your free 30-minute diagnostic session or contact our team directly for immediate assistance.
-          </p>
         </div>
       </section>
+      )}
       <section className="section" id="contact">
       <div className="container contact">
         <div data-reveal="left">

@@ -1,9 +1,21 @@
+import { useEffect, useState } from "react";
 import Icon from "./Icon";
 import Logo from "./Logo";
 import { footer, site } from "../data/content";
 import { resolveSiteHref } from "../utils/navigation";
 
 export default function Footer() {
+  const [theme, setTheme] = useState(() => {
+    const savedTheme = window.localStorage.getItem("arthass-theme");
+    if (savedTheme === "light" || savedTheme === "dark") return savedTheme;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    window.localStorage.setItem("arthass-theme", theme);
+  }, [theme]);
+
   const socialLinks = ["facebook", "instagram", "linkedin", "youtube"].filter(
     (name) => site.social[name] && site.social[name] !== "#",
   );
@@ -73,6 +85,28 @@ export default function Footer() {
           <span className="legal">
             {footer.legal.filter((l) => l.href && l.href !== "#").map((l) => <a key={l.label} href={l.href}>{l.label}</a>)}
           </span>
+          <div className="theme-switcher" aria-label="Choose website theme">
+            <button
+              type="button"
+              className={theme === "light" ? "is-active" : ""}
+              onClick={() => setTheme("light")}
+              aria-label="Use light mode"
+              aria-pressed={theme === "light"}
+            >
+              <span aria-hidden="true">☀</span>
+              Light
+            </button>
+            <button
+              type="button"
+              className={theme === "dark" ? "is-active" : ""}
+              onClick={() => setTheme("dark")}
+              aria-label="Use dark mode"
+              aria-pressed={theme === "dark"}
+            >
+              <span aria-hidden="true">☾</span>
+              Dark
+            </button>
+          </div>
         </div>
       </div>
     </footer>
