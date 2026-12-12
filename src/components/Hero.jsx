@@ -22,7 +22,7 @@ const heroServices = [
 
 function HeroTypewriterTitle() {
   const [phraseIndex, setPhraseIndex] = useState(0);
-  const [displayedPhrase, setDisplayedPhrase] = useState("");
+  const [displayedPhrase, setDisplayedPhrase] = useState(heroPhrases[0]);
   const [isDeleting, setIsDeleting] = useState(false);
 
   useEffect(() => {

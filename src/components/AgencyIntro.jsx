@@ -1,5 +1,5 @@
 import { aboutIntro } from "../data/content";
-import ideaImage from "../../idea.webp";
+import ideaImage from "../../idea-small.webp";
 
 export default function AgencyIntro({ content = aboutIntro }) {
   if (content !== aboutIntro) {
@@ -43,6 +43,8 @@ export default function AgencyIntro({ content = aboutIntro }) {
                 className="agency-intro-image"
                 src={ideaImage}
                 alt="Creative idea illustration with a character holding pencils"
+                width="960"
+                height="674"
                 loading="lazy"
                 decoding="async"
               />
@@ -68,6 +70,8 @@ export default function AgencyIntro({ content = aboutIntro }) {
             className="agency-intro-image"
             src={ideaImage}
             alt="Creative idea illustration with a character holding pencils"
+            width="960"
+            height="674"
             loading="lazy"
             decoding="async"
           />

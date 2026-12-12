@@ -2735,6 +2735,7 @@ body { background: #fffdfa; }
   position: relative;
   z-index: 3;
   max-width: 580px;
+  animation-duration: 550ms;
   text-align: left;
 }
 .hero-creative .hero-copy .pill {
