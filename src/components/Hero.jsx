@@ -5,12 +5,12 @@ import { site } from "../data/content";
 const heroPhrases = ["ANALYSE", "DESIGN", "CREATE", "PUBLISH"];
 
 const creativeTiles = [
-  { image: "/hero-1.jpeg" },
-  { image: "/hero-2.jpeg" },
-  { image: "/hero-3.jpeg" },
-  { image: "/hero-4.jpeg" },
-  { image: "/hero-5.jpeg" },
-  { image: "/hero-6.jpeg" },
+  { image: "/hero-1.png" },
+  { image: "/hero-2.png" },
+  { image: "/hero-3.png" },
+  { image: "/hero-4.png" },
+  { image: "/hero-5.png" },
+  { image: "/hero-6.png" },
 ];
 
 const heroServices = [
