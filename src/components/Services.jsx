@@ -14,25 +14,25 @@ export default function Services({ showContentSections = false }) {
         </div>
         <div className="service-box-grid">
           {services.items.map((s, index) => (
-            <div key={s.title} className="serviceBox" data-reveal="up" data-reveal-order={index}>
-              <a href={resolveSiteHref(s.href)} className="service-icon" aria-label={`Explore ${s.title}`}>
+            <a
+              key={s.title}
+              href={resolveSiteHref("/contact/")}
+              className="serviceBox"
+              aria-label={`Contact us about ${s.title}`}
+              data-reveal="up"
+              data-reveal-order={index}
+            >
+              <span className="service-icon" aria-hidden="true">
                 <span><Icon name={s.icon} size={24} /></span>
-              </a>
+              </span>
               <div className="service-content">
-                <a href={resolveSiteHref(s.href)}>
-                  <h3 className="service-box-heading">{s.title}</h3>
-                  <p className="description">{s.text}</p>
-                </a>
-                <a
-                  href={resolveSiteHref(s.href)}
-                  className="read-more"
-                  aria-label={`Read more about ${s.title}`}
-                  title="Read More"
-                >
+                <h3 className="service-box-heading">{s.title}</h3>
+                <p className="description">{s.text}</p>
+                <span className="read-more" aria-hidden="true">
                   <Icon name="plus" size={16} />
-                </a>
+                </span>
               </div>
-            </div>
+            </a>
           ))}
         </div>
         {showContentSections && (

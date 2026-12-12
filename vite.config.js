@@ -10,24 +10,30 @@ export default defineConfig({
     react(),
     {
       name: "google-tag-manager",
-      transformIndexHtml() {
-        return [
-          {
-            tag: "script",
-            attrs: {
-              async: true,
-              src: "https://www.googletagmanager.com/gtm.js?id=GTM-MHMMHHLB",
+      transformIndexHtml(html) {
+        const fontStylesheet = "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap";
+        const blockingFontLink = `<link href="${fontStylesheet}" rel="stylesheet" />`;
+        const asyncFontLink = `<link rel="preload" as="style" href="${fontStylesheet}" onload="this.onload=null;this.rel='stylesheet'" />\n    <noscript><link href="${fontStylesheet}" rel="stylesheet" /></noscript>`;
+        return {
+          html: html.replace(blockingFontLink, asyncFontLink),
+          tags: [
+            {
+              tag: "script",
+              attrs: {
+                async: true,
+                src: "https://www.googletagmanager.com/gtm.js?id=GTM-MHMMHHLB",
+              },
+              injectTo: "head",
             },
-            injectTo: "head",
-          },
-          {
-            tag: "script",
-            children: `window.dataLayer = window.dataLayer || [];
+            {
+              tag: "script",
+              children: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());`,
-            injectTo: "head",
-          },
-        ];
+              injectTo: "head",
+            },
+          ],
+        };
       },
     },
   ],

@@ -17,10 +17,8 @@ export default function AgencyIntro({ content = aboutIntro }) {
           <div className="container clients-hero-inner">
             <div className="clients-hero-copy">
               <span className="clients-hero-eyebrow"><span className="live-dot" aria-hidden="true" />About ARTHASS</span>
-              <h1 id="about-hero-heading">
-                Driven by Vision, Engineered for <em>Market Leadership</em>
-              </h1>
-              <p>{content.text}</p>
+              <h1 id="about-hero-heading">About <em>ARTHASS</em></h1>
+              <p>We are an end-to-end IT Solutions providing major services such as website development, mobile application development, digital marketing, custom web portal, IT team for your next idea, ERP development, for all your business needs.</p>
               <a href="#about-intro" className="clients-hero-button">
                 Discover Our Story
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

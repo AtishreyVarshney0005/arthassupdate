@@ -5,12 +5,12 @@ import { site } from "../data/content";
 const heroPhrases = ["ANALYSE", "DESIGN", "CREATE", "PUBLISH"];
 
 const creativeTiles = [
-  { image: "/hero-1.webp" },
-  { image: "/hero-2.webp" },
-  { image: "/hero-3.webp" },
-  { image: "/hero-4.webp" },
-  { image: "/hero-5.webp" },
-  { image: "/hero-6.webp" },
+  { image: "/hero-1.webp", smallImage: "/hero-small/hero-1.webp", mobileImage: "/hero-small/hero-1-480.webp" },
+  { image: "/hero-2.webp", smallImage: "/hero-small/hero-2.webp", mobileImage: "/hero-small/hero-2-480.webp" },
+  { image: "/hero-3.webp", smallImage: "/hero-small/hero-3.webp", mobileImage: "/hero-small/hero-3-480.webp" },
+  { image: "/hero-4.webp", smallImage: "/hero-small/hero-4.webp", mobileImage: "/hero-small/hero-4-480.webp" },
+  { image: "/hero-5.webp", smallImage: "/hero-small/hero-5.webp", mobileImage: "/hero-small/hero-5-480.webp" },
+  { image: "/hero-6.webp", smallImage: "/hero-small/hero-6.webp", mobileImage: "/hero-small/hero-6-480.webp" },
 ];
 
 const heroServices = [
@@ -20,7 +20,7 @@ const heroServices = [
   "Ad Design & Branding",
 ];
 
-export default function Hero() {
+function HeroTypewriterTitle() {
   const [phraseIndex, setPhraseIndex] = useState(0);
   const [displayedPhrase, setDisplayedPhrase] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -53,17 +53,23 @@ export default function Hero() {
   }, [displayedPhrase, isDeleting, phraseIndex]);
 
   return (
+    <h1 className="hero-typewriter-title" aria-label="We analyse, we design, we create, and we publish">
+      <span className="hero-typewriter-static" aria-hidden="true">WE </span>
+      <span className="hero-typewriter-phrase" aria-hidden="true">{displayedPhrase}</span>
+      <span className="hero-typewriter-static" aria-hidden="true"> !</span>
+      <span className="hero-typewriter-cursor" aria-hidden="true" />
+    </h1>
+  );
+}
+
+export default function Hero() {
+  return (
     <section className="hero hero-creative" id="home">
       <div className="hero-bg" aria-hidden="true" />
       <div className="container hero-inner">
         <div className="hero-copy">
           <span className="pill">Digital Growth Partner <i /> Strategy · Creativity · Performance</span>
-          <h1 className="hero-typewriter-title" aria-label="We analyse, we design, we create, and we publish">
-            <span className="hero-typewriter-static" aria-hidden="true">WE </span>
-            <span className="hero-typewriter-phrase" aria-hidden="true">{displayedPhrase}</span>
-            <span className="hero-typewriter-static" aria-hidden="true"> !</span>
-            <span className="hero-typewriter-cursor" aria-hidden="true" />
-          </h1>
+          <HeroTypewriterTitle />
           <h2 className="hero-subheading">We Will Be Your Backbone</h2>
           <p>ARTHASS connects strategy, creative production and performance marketing to help educational institutions strengthen their digital presence, communicate their value and attract relevant audiences. We build connected marketing systems around your goals not disconnected activities.</p>
           <div className="hero-actions">
@@ -84,7 +90,16 @@ export default function Hero() {
               className={`hero-creative-tile hero-creative-tile-${index + 1}`}
               key={tile.image}
             >
-              <img src={tile.image} alt="" />
+              <img
+                src={tile.image}
+                srcSet={`${tile.mobileImage} 480w, ${tile.smallImage} 960w, ${tile.image} 1600w`}
+                sizes="(max-width: 640px) 38vw, 26vw"
+                alt=""
+                width="1600"
+                height="1000"
+                fetchPriority={index === 0 ? "high" : "low"}
+                decoding="async"
+              />
             </div>
           ))}
           <span className="hero-wall-spark hero-wall-spark-one">✦</span>

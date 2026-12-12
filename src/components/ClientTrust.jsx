@@ -1,30 +1,30 @@
 import TypewriterHeading from "./TypewriterHeading";
 
-import clientLogo1 from "../../Logo/1.jpeg";
-import clientLogo2 from "../../Logo/2.jpg";
-import clientLogo3 from "../../Logo/3.png";
-import clientLogo4 from "../../Logo/4.webp";
-import clientLogo5 from "../../Logo/5.webp";
-import clientLogo6 from "../../Logo/6.webp";
-import clientLogo7 from "../../Logo/7.webp";
-import clientLogo10 from "../../Logo/10.webp";
-import clientLogo11 from "../../Logo/11.webp";
-import clientLogo12 from "../../Logo/12.webp";
-import clientLogo21 from "../../Logo/21.jpg";
-import clientLogo22 from "../../Logo/22.jpg";
-import clientLogo23 from "../../Logo/23.jpg";
-import clientLogo24 from "../../Logo/24.jpg";
-import clientLogo25 from "../../Logo/25.jpg";
-import clientLogo51 from "../../Logo/51.webp";
-import clientLogo52 from "../../Logo/52.webp";
-import clientLogo53 from "../../Logo/53.webp";
-import clientLogo101 from "../../Logo/101.jpeg";
-import clientLogo102 from "../../Logo/102.png";
-import clientLogo103 from "../../Logo/103.png";
-import clientLogo104 from "../../Logo/104.jpeg";
-import clientLogo105 from "../../Logo/105.jpeg";
-import clientLogo106 from "../../Logo/106.jpeg";
-import clientLogo107 from "../../Logo/107.jpeg";
+import clientLogo1 from "../../Logo/optimized/1.webp";
+import clientLogo2 from "../../Logo/optimized/2.webp";
+import clientLogo3 from "../../Logo/optimized/3.webp";
+import clientLogo4 from "../../Logo/optimized/4.webp";
+import clientLogo5 from "../../Logo/optimized/5.webp";
+import clientLogo6 from "../../Logo/optimized/6.webp";
+import clientLogo7 from "../../Logo/optimized/7.webp";
+import clientLogo10 from "../../Logo/optimized/10.webp";
+import clientLogo11 from "../../Logo/optimized/11.webp";
+import clientLogo12 from "../../Logo/optimized/12.webp";
+import clientLogo21 from "../../Logo/optimized/21.webp";
+import clientLogo22 from "../../Logo/optimized/22.webp";
+import clientLogo23 from "../../Logo/optimized/23.webp";
+import clientLogo24 from "../../Logo/optimized/24.webp";
+import clientLogo25 from "../../Logo/optimized/25.webp";
+import clientLogo51 from "../../Logo/optimized/51.webp";
+import clientLogo52 from "../../Logo/optimized/52.webp";
+import clientLogo53 from "../../Logo/optimized/53.webp";
+import clientLogo101 from "../../Logo/optimized/101.webp";
+import clientLogo102 from "../../Logo/optimized/102.webp";
+import clientLogo103 from "../../Logo/optimized/103.webp";
+import clientLogo104 from "../../Logo/optimized/104.webp";
+import clientLogo105 from "../../Logo/optimized/105.webp";
+import clientLogo106 from "../../Logo/optimized/106.webp";
+import clientLogo107 from "../../Logo/optimized/107.webp";
 
 const clientLogos = [
   clientLogo1,
@@ -111,7 +111,10 @@ export default function ClientTrust({ showHero = true }) {
                     <img
                       src={logo}
                       alt={index >= row.length ? "" : `Client ${rowIndex * 8 + index + 1}`}
+                      width="300"
+                      height="100"
                       loading="lazy"
+                      decoding="async"
                     />
                   </li>
                 ))}

@@ -14,7 +14,7 @@ export default function WhatsAppButton() {
       rel="noopener noreferrer"
       aria-label="Chat with Arthass on WhatsApp"
     >
-      <img src="/whatsapp.png" alt="" />
+      <img src="/whatsapp.webp" alt="" width="128" height="128" />
     </a>
   );
 }
