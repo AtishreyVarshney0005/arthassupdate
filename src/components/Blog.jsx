@@ -68,7 +68,7 @@ function BlogHero() {
           <div className="blog-art-orbit blog-art-orbit-one" />
           <div className="blog-art-orbit blog-art-orbit-two" />
           <div className="blog-art-center">
-            <img src="/logo.jpeg" alt="ARTHASS" />
+            <img src="/logo.webp" alt="ARTHASS" />
             <span>IDEAS IN MOTION</span>
           </div>
           <div className="blog-art-note blog-art-note-top"><span>01</span> Think clearly</div>

@@ -1,13 +1,3 @@
-import educationImage from "../../Education.jpeg";
-import hospitalityImage from "../../Toursism.jpeg";
-import realEstateImage from "../../Real State.jpeg";
-import textileImage from "../../Textile.jpeg";
-import jewelleryImage from "../../Jwellwery.jpeg";
-import solarImage from "../../Solar Power.jpeg";
-import itImage from "../../IT.jpeg";
-import pharmaceuticalImage from "../../Pharmacueticals.jpeg";
-import foodImage from "../../Food.jpeg";
-
 const contactPhone = "+91 9149104660";
 const growthConsultationMessage = "Hello ARTHASS! I'd like to book a growth consultation. Please share the details.";
 const growthConsultationHref = `https://wa.me/${contactPhone.replace(/\D/g, "")}?text=${encodeURIComponent(growthConsultationMessage)}`;
@@ -176,15 +166,15 @@ export const industries = {
   closingText: "No matter where your business stands today, we're here to help you take it further.",
   cta: "Discuss a project",
   items: [
-    { title: "Education Growth Marketing", tags: "Strategy | Creative | Digital", image: educationImage, tone: "violet" },
-    { title: "Hospitality & Tourism", tags: "Strategy | Creative | Marketing", image: hospitalityImage, tone: "green" },
-    { title: "Real Estate Marketing", tags: "Design | Development | Marketing", image: realEstateImage, tone: "red" },
-    { title: "Textile", tags: "Design | Manufacturing | Innovation", image: textileImage, tone: "violet" },
-    { title: "Jewellery", tags: "Design | Craftsmanship | Luxury", image: jewelleryImage, tone: "red" },
-    { title: "Solar Power", tags: "Clean Energy | Sustainability | Green Future", image: solarImage, tone: "green" },
-    { title: "IT", tags: "Software | Cloud | Digital Solutions", image: itImage, tone: "violet" },
-    { title: "Pharmaceutical", tags: "Healthcare | Research | Better Life", image: pharmaceuticalImage, tone: "cyan" },
-    { title: "Food", tags: "Nutrition | Quality | Healthy Living", image: foodImage, tone: "green" },
+    { title: "Education Growth Marketing", tags: "Strategy | Creative | Digital", image: "/industries/education.png", tone: "violet" },
+    { title: "Hospitality & Tourism", tags: "Strategy | Creative | Marketing", image: "/industries/hospitality.png", tone: "green" },
+    { title: "Real Estate Marketing", tags: "Design | Development | Marketing", image: "/industries/real-estate.png", tone: "red" },
+    { title: "Textile", tags: "Design | Manufacturing | Innovation", image: "/industries/textile.jpg", tone: "violet" },
+    { title: "Jewellery", tags: "Design | Craftsmanship | Luxury", image: "/industries/jewellery.jpg", tone: "red" },
+    { title: "Solar Power", tags: "Clean Energy | Sustainability | Green Future", image: "/industries/solar-power.jpg", tone: "green" },
+    { title: "IT", tags: "Software | Cloud | Digital Solutions", image: "/industries/it.jpg", tone: "violet" },
+    { title: "Pharmaceutical", tags: "Healthcare | Research | Better Life", image: "/industries/pharmaceutical.jpg", tone: "cyan" },
+    { title: "Food", tags: "Nutrition | Quality | Healthy Living", image: "/industries/food.jpg", tone: "green" },
   ],
 };
 
@@ -204,7 +194,7 @@ export const process = {
 };
 
 export const faqs = {
-  heading: "Common questions",
+  heading: "FAQ's",
   items: [
     { q: "What does ARTHASS do?", a: "ARTHASS connects marketing strategy, creative production and performance-led digital marketing. Depending on the agreed scope, this can include content, photo/video production, social media, SEO, paid campaigns, websites and enquiry workflows." },
     { q: "Can I combine multiple services?", a: "Yes. We can combine strategy, development, advertising and creative production into a connected plan, or work on a specific service based on your goals." },
@@ -276,7 +266,7 @@ export const footer = {
     { label: "Clients", href: "/clients.html" },
     { label: "Contact", href: "/contact.html" },
   ],
-  services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Content Systems", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
+  services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Media Marketing", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
   education: {
     eyebrow: "For schools & colleges",
     heading: "Digital growth for educational institutions.",

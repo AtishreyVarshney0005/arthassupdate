@@ -475,6 +475,7 @@ button { font: inherit; cursor: pointer; }
 
 /* FAQ */
 .faq-item { border-bottom: 1px solid var(--line); }
+.faq-item h3 { margin: 0; padding: 18px 4px 8px; font-size: 14.5px; line-height: 1.4; color: var(--ink); }
 .faq-item button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 4px; border: 0; background: none; text-align: left; font-weight: 600; font-size: 14.5px; color: var(--ink); }
 .faq-item svg { transition: transform .2s; color: var(--violet); flex: none; }
 .faq-item.open svg { transform: rotate(45deg); }
@@ -875,6 +876,7 @@ body { background: #fffdfa; }
 }
 .steps h3 { margin-top: 12px; }
 
+.faq-item h3 { padding-block: 21px 8px; font-size: 15px; }
 .faq-item button { padding-block: 21px; font-size: 15px; }
 .faq-item p { max-width: 680px; padding-bottom: 20px; }
 .faq-item button:hover { color: var(--violet); }
@@ -3508,6 +3510,7 @@ body {
 .circle-btn { border-color: var(--brand-light-gold); color: var(--brand-light-gold); }
 .dots button.on { background: var(--brand-light-gold); }
 .faq-item { border-color: var(--brand-border); }
+.faq-item h3 { color: var(--brand-dark-brown); }
 .faq-item button { color: var(--brand-dark-brown); }
 .faq-item button:hover { color: var(--brand-gold); }
 .faq-item p { color: var(--brand-body); }

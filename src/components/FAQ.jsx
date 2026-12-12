@@ -1,10 +1,7 @@
-import { useState } from "react";
-import Icon from "./Icon";
 import TypewriterHeading from "./TypewriterHeading";
 import { faqs } from "../data/content";
 
 export default function FAQ() {
-  const [open, setOpen] = useState(0);
   return (
     <section className="section section-tight" id="faqs">
       <div className="container narrow">
@@ -14,22 +11,9 @@ export default function FAQ() {
         </div>
         <div className="faq">
           {faqs.items.map((f, i) => (
-            <div key={f.q} className={`faq-item ${open === i ? "open" : ""}`} data-reveal="up" data-reveal-order={i}>
-              <button
-                id={`faq-trigger-${i}`}
-                onClick={() => setOpen(open === i ? -1 : i)}
-                aria-expanded={open === i}
-                aria-controls={`faq-answer-${i}`}
-              >
-                <span>{f.q}</span>
-                <Icon name="plus" size={18} />
-              </button>
-              <p
-                id={`faq-answer-${i}`}
-                role="region"
-                aria-labelledby={`faq-trigger-${i}`}
-                hidden={open !== i}
-              >
+            <div key={f.q} className="faq-item" data-reveal="up" data-reveal-order={i}>
+              <h3 id={`faq-question-${i}`}>{f.q}</h3>
+              <p id={`faq-answer-${i}`} role="region" aria-labelledby={`faq-question-${i}`}>
                 {f.a}
               </p>
             </div>

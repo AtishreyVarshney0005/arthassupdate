@@ -6,7 +6,31 @@ const blogPostInputs = Object.fromEntries(
   blogPosts.map((post) => [`blog-${post.slug}`, `blog/${post.slug}/index.html`]),
 );
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    {
+      name: "google-tag-manager",
+      transformIndexHtml() {
+        return [
+          {
+            tag: "script",
+            attrs: {
+              async: true,
+              src: "https://www.googletagmanager.com/gtm.js?id=GTM-MHMMHHLB",
+            },
+            injectTo: "head",
+          },
+          {
+            tag: "script",
+            children: `window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`,
+            injectTo: "head",
+          },
+        ];
+      },
+    },
+  ],
   build: {
     rollupOptions: {
       input: {

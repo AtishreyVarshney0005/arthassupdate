@@ -43,7 +43,7 @@ export default function Approach({ showAboutContent = false }) {
         )}
         <div className="purpose-block">
           <div className="purpose-heading" data-reveal="up">
-            <img className="purpose-logo" src="/tablogo.jpeg" alt="ARTHASS" />
+            <img className="purpose-logo" src="/tablogo.webp" alt="ARTHASS" />
             <p>{approach.visionMissionEyebrow}</p>
           </div>
           <div className="purpose-grid">
