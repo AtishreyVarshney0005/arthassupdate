@@ -53,7 +53,6 @@ export default function App() {
           </>
         ) : isContactPage ? (
           <>
-            <Hero />
             <Contact />
           </>
         ) : isIndustriesPage ? (

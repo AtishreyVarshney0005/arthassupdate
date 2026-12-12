@@ -151,18 +151,18 @@ export const services = {
     },
   ],
   items: [
+    { icon: "camera", tone: "red", title: "Digital Marketing", text: "Nowadays digital marketing is one of the popular ways to boost or promote brands and products through the internet and other digital channels. Some businesses have a specific audience.", href: "#contact" },
+    { icon: "globe", tone: "violet", title: "Websites & Landing Pages", text: "A clear digital destination that explains your offer and guides visitors to a useful next step.", href: "#contact" },
+    { icon: "globe", tone: "green", title: "App Development", text: "Build mobile applications that make your services easier to access and use.", href: "#contact" },
+    { icon: "chart", tone: "violet", title: "ERP", text: "We help you to manage your business activities by integrating your back and front office applications.", href: "#contact" },
+    { icon: "share", tone: "violet", title: "Meta Ads", text: "Run audience-focused campaigns across Facebook and Instagram to build awareness and generate enquiries.", href: "#contact" },
+    { icon: "megaphone", tone: "red", title: "Google Ads", text: "Reach people actively searching for your products or services with targeted Google campaigns.", href: "#contact" },
+    { icon: "share", tone: "green", title: "Social Media Marketing", text: "Move from random posting to a purposeful content system with audience-led themes.", href: "#contact" },
     { icon: "compass", tone: "violet", title: "Growth Strategy", text: "Build a clearer plan for your marketing: audience, message, channel priorities and measurable objectives.", href: "#contact" },
-    { icon: "camera", tone: "red", title: "Creative Production", text: "Photography, video, reels, campaign assets and brand content that tell your story.", href: "#contact" },
     { icon: "megaphone", tone: "green", title: "Performance Marketing", text: "Plan, launch and improve paid campaigns with clear objectives and appropriate tracking.", href: "#contact" },
     { icon: "search", tone: "red", title: "SEO & Local Search", text: "Help relevant audiences find your business through technical foundations and useful content.", href: "#contact" },
-    { icon: "globe", tone: "violet", title: "Websites & Landing Pages", text: "A clear digital destination that explains your offer and guides visitors to a useful next step.", href: "#contact" },
-    { icon: "share", tone: "green", title: "Social Content Systems", text: "Move from random posting to a purposeful content system with audience-led themes.", href: "#contact" },
     { icon: "funnel", tone: "violet", title: "Lead Generation", text: "Make enquiries easier to capture, route and review through forms, tracking and follow-up.", href: "#contact" },
-    { icon: "globe", tone: "green", title: "App Development", text: "Build mobile applications that make your services easier to access and use.", href: "#contact" },
-    { icon: "megaphone", tone: "red", title: "Google Ads", text: "Reach people actively searching for your products or services with targeted Google campaigns.", href: "#contact" },
-    { icon: "share", tone: "violet", title: "Meta Ads", text: "Run audience-focused campaigns across Facebook and Instagram to build awareness and generate enquiries.", href: "#contact" },
     { icon: "play", tone: "green", title: "Video Production", text: "Create polished videos, reels and campaign content that bring your brand story to life.", href: "#contact" },
-    { icon: "camera", tone: "red", title: "AI Image Creation", text: "Generate original AI-assisted visuals for your brand, campaigns and social content.", href: "#contact" },
   ],
 };
 
@@ -204,7 +204,7 @@ export const process = {
 };
 
 export const faqs = {
-  heading: "FAQ's",
+  heading: "Frequently Asked Questions",
   items: [
     { q: "What does ARTHASS do?", a: "ARTHASS connects marketing strategy, creative production and performance-led digital marketing. Depending on the agreed scope, this can include content, photo/video production, social media, SEO, paid campaigns, websites and enquiry workflows." },
     { q: "Can I combine multiple services?", a: "Yes. We can combine strategy, development, advertising and creative production into a connected plan, or work on a specific service based on your goals." },
@@ -276,7 +276,24 @@ export const footer = {
     { label: "Clients", href: "/clients/" },
     { label: "Contact", href: "/contact/" },
   ],
-  services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Media Marketing", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
+  services: [
+    "AI Image Creation",
+    "AI Image and Video Generation",
+    "App Development",
+    "Creative Production",
+    "Digital Marketing",
+    "ERP",
+    "GMB Profile",
+    "Google Ads",
+    "Growth Strategy",
+    "Lead Generation",
+    "Meta Ads",
+    "Performance Marketing",
+    "SEO & Local Search",
+    "Social Media Marketing",
+    "Video Production",
+    "Websites & Landing Pages",
+  ],
   education: {
     eyebrow: "For schools & colleges",
     heading: "Digital growth for educational institutions.",
