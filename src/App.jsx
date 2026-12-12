@@ -1,7 +1,9 @@
-import { lazy, Suspense, useEffect } from "react";
+import { useEffect } from "react";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import AgencyIntro from "./components/AgencyIntro";
 import Approach from "./components/Approach";
+import Resources from "./components/Resources";
 import Services from "./components/Services";
 import Work from "./components/Work";
 import Process from "./components/Process";
@@ -13,14 +15,10 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ScrollReveal from "./components/ScrollReveal";
 import WhatsAppButton from "./components/WhatsAppButton";
+import ServicesHero from "./components/ServicesHero";
+import IndustriesHero from "./components/IndustriesHero";
 import { aboutPageIntro } from "./data/content";
-
-const AgencyIntro = lazy(() => import("./components/AgencyIntro"));
-const Resources = lazy(() => import("./components/Resources"));
-const ServicesHero = lazy(() => import("./components/ServicesHero"));
-const IndustriesHero = lazy(() => import("./components/IndustriesHero"));
-const BlogPage = lazy(() => import("./components/Blog").then((module) => ({ default: module.BlogPage })));
-const BlogArticle = lazy(() => import("./components/Blog").then((module) => ({ default: module.BlogArticle })));
+import { BlogArticle, BlogPage } from "./components/Blog";
 
 export default function App() {
   const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
@@ -43,55 +41,53 @@ export default function App() {
       <ScrollReveal />
       <Header />
       <main>
-        <Suspense fallback={null}>
-          {isAboutPage ? (
-            <>
-              <AgencyIntro content={aboutPageIntro} />
-              <Approach showAboutContent />
-            </>
-          ) : isServicesPage ? (
-            <>
-              <ServicesHero />
-              <Services showContentSections />
-              <AgencyIntro />
-            </>
-          ) : isResourcesPage ? (
-            <>
-              <Resources />
-              <FAQ />
-            </>
-          ) : isContactPage ? (
-            <>
-              <Contact />
-            </>
-          ) : isIndustriesPage ? (
-            <>
-              <IndustriesHero />
-              <Work showIndustryDetails />
-            </>
-          ) : isClientsPage ? (
-            <>
-              <ClientTrust />
-            </>
-          ) : isBlogPage ? (
-            <BlogPage />
-          ) : articleSlug ? (
-            <BlogArticle slug={articleSlug} />
-          ) : (
-            <>
-              <Hero />
-              <Approach />
-              <Services />
-              <Work />
-              <ClientTrust showHero={false} />
-              <Process />
-              <Testimonials />
-              <FAQ />
-              <CtaBanner />
-              <Contact showHero={false} />
-            </>
-          )}
-        </Suspense>
+        {isAboutPage ? (
+          <>
+            <AgencyIntro content={aboutPageIntro} />
+            <Approach showAboutContent />
+          </>
+        ) : isServicesPage ? (
+          <>
+            <ServicesHero />
+            <Services showContentSections />
+            <AgencyIntro />
+          </>
+        ) : isResourcesPage ? (
+          <>
+            <Resources />
+            <FAQ />
+          </>
+        ) : isContactPage ? (
+          <>
+            <Contact />
+          </>
+        ) : isIndustriesPage ? (
+          <>
+            <IndustriesHero />
+            <Work showIndustryDetails />
+          </>
+        ) : isClientsPage ? (
+          <>
+            <ClientTrust />
+          </>
+        ) : isBlogPage ? (
+          <BlogPage />
+        ) : articleSlug ? (
+          <BlogArticle slug={articleSlug} />
+        ) : (
+          <>
+            <Hero />
+            <Approach />
+            <Services />
+            <Work />
+            <ClientTrust showHero={false} />
+            <Process />
+            <Testimonials />
+            <FAQ />
+            <CtaBanner />
+            <Contact showHero={false} />
+          </>
+        )}
       </main>
       <Footer />
       <WhatsAppButton />
