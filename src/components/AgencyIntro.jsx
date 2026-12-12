@@ -1,5 +1,5 @@
 import { aboutIntro } from "../data/content";
-import ideaImage from "../../idea.png";
+import ideaImage from "../../idea.webp";
 
 export default function AgencyIntro({ content = aboutIntro }) {
   return (

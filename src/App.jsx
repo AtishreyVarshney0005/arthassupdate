@@ -18,14 +18,14 @@ import { aboutPageIntro } from "./data/content";
 import { BlogArticle, BlogPage } from "./components/Blog";
 
 export default function App() {
-  const pathname = window.location.pathname;
-  const isAboutPage = pathname === "/about.html";
-  const isServicesPage = pathname === "/services.html";
-  const isResourcesPage = pathname === "/resources.html";
-  const isContactPage = pathname === "/contact.html";
-  const isIndustriesPage = pathname === "/industries.html";
-  const isClientsPage = pathname === "/clients.html";
-  const isBlogPage = pathname === "/blog.html";
+  const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
+  const isAboutPage = pathname === "/about" || pathname === "/about.html";
+  const isServicesPage = pathname === "/services" || pathname === "/services.html";
+  const isResourcesPage = pathname === "/resources" || pathname === "/resources.html";
+  const isContactPage = pathname === "/contact" || pathname === "/contact.html";
+  const isIndustriesPage = pathname === "/industries" || pathname === "/industries.html";
+  const isClientsPage = pathname === "/clients" || pathname === "/clients.html";
+  const isBlogPage = pathname === "/blog" || pathname === "/blog.html";
   const articleSlug = pathname.match(/^\/blog\/([^/]+)\/?$/)?.[1];
 
   return (

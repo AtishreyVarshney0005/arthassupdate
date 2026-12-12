@@ -1,3 +1,13 @@
+import educationImage from "../../Education.webp";
+import hospitalityImage from "../../Toursism.webp";
+import realEstateImage from "../../Real State.webp";
+import textileImage from "../../Textile.webp";
+import jewelleryImage from "../../Jwellwery.webp";
+import solarImage from "../../Solar Power.webp";
+import itImage from "../../IT.webp";
+import pharmaceuticalImage from "../../Pharmacueticals.webp";
+import foodImage from "../../Food.webp";
+
 const contactPhone = "+91 9149104660";
 const growthConsultationMessage = "Hello ARTHASS! I'd like to book a growth consultation. Please share the details.";
 const growthConsultationHref = `https://wa.me/${contactPhone.replace(/\D/g, "")}?text=${encodeURIComponent(growthConsultationMessage)}`;
@@ -26,13 +36,13 @@ export const site = {
 
 export const nav = [
   { label: "Home", href: "#home" },
-  { label: "About", href: "/about.html" },
-  { label: "Services", href: "/services.html" },
-  { label: "Industries We Support", href: "/industries.html" },
-  { label: "Clients", href: "/clients.html" },
-  { label: "Blog", href: "/blog.html" },
-  { label: "Resources", href: "/resources.html" },
-  { label: "Contact", href: "/contact.html" },
+  { label: "About", href: "/about/" },
+  { label: "Services", href: "/services/" },
+  { label: "Industries We Support", href: "/industries/" },
+  { label: "Clients", href: "/clients/" },
+  { label: "Blog", href: "/blog/" },
+  { label: "Resources", href: "/resources/" },
+  { label: "Contact", href: "/contact/" },
 ];
 
 export const approach = {
@@ -166,15 +176,15 @@ export const industries = {
   closingText: "No matter where your business stands today, we're here to help you take it further.",
   cta: "Discuss a project",
   items: [
-    { title: "Education Growth Marketing", tags: "Strategy | Creative | Digital", image: "/industries/education.png", tone: "violet" },
-    { title: "Hospitality & Tourism", tags: "Strategy | Creative | Marketing", image: "/industries/hospitality.png", tone: "green" },
-    { title: "Real Estate Marketing", tags: "Design | Development | Marketing", image: "/industries/real-estate.png", tone: "red" },
-    { title: "Textile", tags: "Design | Manufacturing | Innovation", image: "/industries/textile.jpg", tone: "violet" },
-    { title: "Jewellery", tags: "Design | Craftsmanship | Luxury", image: "/industries/jewellery.jpg", tone: "red" },
-    { title: "Solar Power", tags: "Clean Energy | Sustainability | Green Future", image: "/industries/solar-power.jpg", tone: "green" },
-    { title: "IT", tags: "Software | Cloud | Digital Solutions", image: "/industries/it.jpg", tone: "violet" },
-    { title: "Pharmaceutical", tags: "Healthcare | Research | Better Life", image: "/industries/pharmaceutical.jpg", tone: "cyan" },
-    { title: "Food", tags: "Nutrition | Quality | Healthy Living", image: "/industries/food.jpg", tone: "green" },
+    { title: "Education Growth Marketing", tags: "Strategy | Creative | Digital", image: educationImage, tone: "violet" },
+    { title: "Hospitality & Tourism", tags: "Strategy | Creative | Marketing", image: hospitalityImage, tone: "green" },
+    { title: "Real Estate Marketing", tags: "Design | Development | Marketing", image: realEstateImage, tone: "red" },
+    { title: "Textile", tags: "Design | Manufacturing | Innovation", image: textileImage, tone: "violet" },
+    { title: "Jewellery", tags: "Design | Craftsmanship | Luxury", image: jewelleryImage, tone: "red" },
+    { title: "Solar Power", tags: "Clean Energy | Sustainability | Green Future", image: solarImage, tone: "green" },
+    { title: "IT", tags: "Software | Cloud | Digital Solutions", image: itImage, tone: "violet" },
+    { title: "Pharmaceutical", tags: "Healthcare | Research | Better Life", image: pharmaceuticalImage, tone: "cyan" },
+    { title: "Food", tags: "Nutrition | Quality | Healthy Living", image: foodImage, tone: "green" },
   ],
 };
 
@@ -258,13 +268,13 @@ export const contactForm = {
 export const footer = {
   quickLinks: [
     { label: "Home", href: "#home" },
-    { label: "Services", href: "/services.html" },
-    { label: "About", href: "/about.html" },
-    { label: "Blog", href: "/blog.html" },
-    { label: "Resources", href: "/resources.html" },
-    { label: "Industries We Support", href: "/industries.html" },
-    { label: "Clients", href: "/clients.html" },
-    { label: "Contact", href: "/contact.html" },
+    { label: "Services", href: "/services/" },
+    { label: "About", href: "/about/" },
+    { label: "Blog", href: "/blog/" },
+    { label: "Resources", href: "/resources/" },
+    { label: "Industries We Support", href: "/industries/" },
+    { label: "Clients", href: "/clients/" },
+    { label: "Contact", href: "/contact/" },
   ],
   services: ["Growth Strategy", "Creative Production", "Performance Marketing", "SEO & Local Search", "Websites & Landing Pages", "Social Media Marketing", "Lead Generation", "App Development", "Google Ads", "Meta Ads", "Video Production", "AI Image Creation"],
   education: {

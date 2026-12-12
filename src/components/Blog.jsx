@@ -272,7 +272,7 @@ export function BlogArticle({ slug }) {
           <span className="blog-eyebrow">The page has moved on</span>
           <h1>We couldn’t find that insight.</h1>
           <p>Explore the latest ideas and practical guides in the ARTHASS journal.</p>
-          <a className="blog-button" href="/blog.html"><ArrowLeft size={16} /> Back to the journal</a>
+          <a className="blog-button" href="/blog/"><ArrowLeft size={16} /> Back to the journal</a>
         </div>
       </div>
     );
@@ -281,7 +281,7 @@ export function BlogArticle({ slug }) {
   return (
     <div className="blog-article-page">
       <div className="container">
-        <a className="blog-back-link" href="/blog.html"><ArrowLeft size={16} aria-hidden="true" /> All insights</a>
+        <a className="blog-back-link" href="/blog/"><ArrowLeft size={16} aria-hidden="true" /> All insights</a>
         <header className="blog-article-header">
           <span className="blog-article-category">{post.category}</span>
           <h1>{post.title}</h1>
@@ -301,7 +301,7 @@ export function BlogArticle({ slug }) {
                 </li>
               ))}
             </ol>
-            <a className="blog-aside-cta" href="/contact.html">Have a growth question? <ArrowUpRight size={15} aria-hidden="true" /></a>
+            <a className="blog-aside-cta" href="/contact/">Have a growth question? <ArrowUpRight size={15} aria-hidden="true" /></a>
           </aside>
           <article className="blog-article-content">
             <p className="blog-article-intro">{post.excerpt}</p>
@@ -322,7 +322,7 @@ export function BlogArticle({ slug }) {
           <section className="blog-related">
             <div className="blog-section-heading">
               <div><span className="blog-eyebrow">Keep exploring</span><h2>More in {post.category}</h2></div>
-              <a className="blog-related-link" href="/blog.html">All insights <ArrowRight size={15} /></a>
+              <a className="blog-related-link" href="/blog/">All insights <ArrowRight size={15} /></a>
             </div>
             <div className="blog-grid blog-related-grid">
               {relatedPosts.map((item) => <BlogCard post={item} key={item.slug} />)}
